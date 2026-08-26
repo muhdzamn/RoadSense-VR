@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "818605365528",
+    "project_id": "roadsense-vr",
+    "storage_bucket": "roadsense-vr.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:818605365528:android:358f92e2e19eca410c266d",
+        "android_client_info": {
+          "package_name": "com.roadsense.vr"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAag68KDLEQailL0U3e_6D-ezRBoRFR7uk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
