@@ -1,0 +1,32 @@
+newmtl Leaves1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0102561 0.0101182 0.010535 
+
+d 0.901961
+
+Ns 0
+
+map_Ka Leaves1_diff.png
+map_Kd Leaves1_diff.png
+map_d Leaves1_diff.png
+
+newmtl Trunk1Mtl
+Material Color
+Ka 0.151058 0.0938759 0.0563741
+Kd 0.151058 0.0938759 0.0563741
+Ks 0.0100705 0.00625839 0.00375827 
+
+d 1
+
+Ns 0
+
+map_Ka Trunk1_diff.png
+map_Kd Trunk1_diff.png
+map_d Trunk1_diff.png
+
+map_Bump Trunk1_nmap.png
+
+map_Ns Trunk1_spec.png
+

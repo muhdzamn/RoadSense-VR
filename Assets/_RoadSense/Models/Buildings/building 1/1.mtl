@@ -1,0 +1,4305 @@
+newmtl Bldgatop30wallatrim2Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallatrim1_diff.png
+map_Kd Bldgatop30wallatrim1_diff.png
+map_d Bldgatop30wallatrim1_diff.png
+
+map_Bump Bldgatop30wallatrim1_nmap.png
+
+map_Ns Bldgatop30wallatrim1_spec.png
+
+map_Ke Bldgatop30wallatrim2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop30wallshortawindowpanes1Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatop30wallshortawindowpanes1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop30wallshortaglass1Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatop30wallshortaglass1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owallshortawindowpanes3Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatopc90owallshortawindowpanes3_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgabotc90owindowaglass4Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgabotc90owindowaglass4_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop30wallshortatrim1Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatop30wallshortatrim1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owindowawindowpanes1Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatopc90owindowawindowpanes1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop30wallshortawall1Mtl
+Material Color
+Ka 0.00715504 0.018913 0.0315514
+Kd 0.00715504 0.018913 0.0315514
+Ks 0.000448943 0.0011867 0.0019797 
+
+d 1
+
+Ns 0
+
+map_Ka Bldgatop30wallshortawall1_diff.png
+map_Kd Bldgatop30wallshortawall1_diff.png
+map_d Bldgatop30wallshortawall1_diff.png
+
+map_Bump Bldgatop30wallshortawall1_nmap.png
+
+map_Ns Bldgatop30wallshortawall1_spec.png
+
+newmtl Bldgatop30wallshortawall2Mtl
+Material Color
+Ka 0.25084 0.259027 0.190463
+Kd 0.25084 0.259027 0.190463
+Ks 0.015739 0.0162527 0.0119506 
+
+d 0.152941
+
+Ns 0
+
+map_Ka Bldgatop30wallshortawall2_diff.png
+map_Kd Bldgatop30wallshortawall2_diff.png
+map_d Bldgatop30wallshortawall2_diff.png
+
+newmtl Bldgabot15dooratrim1Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgabot15dooratrim1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owallshortatrim7Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatopc90owallshortatrim7_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75wallshortaglass1Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatop75wallshortaglass1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop30wallawindowpanes1Mtl
+Material Color
+Ka 0.88318 0.804559 0.579547
+Kd 0.88318 0.804559 0.579547
+Ke 1 1 1
+Ks 0.0761959 0.0694129 0.0500001 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatop30wallawindowpanes1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75wallshortawall2Mtl
+Material Color
+Ka 0.302126 0.173439 0.0619075
+Kd 0.302126 0.173439 0.0619075
+Ks 0.0189569 0.0108824 0.00388439 
+
+d 1
+
+Ns 0
+
+map_Ka Bldgatop30wallshortawall2_diff.png
+map_Kd Bldgatop30wallshortawall2_diff.png
+map_d Bldgatop30wallshortawall2_diff.png
+
+newmtl Bldgatop75wallshortatrim1Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatop75wallshortatrim1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop30wallshortawindowpanes2Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatop30wallshortawindowpanes2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owallshortaglass4Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatopc90owallshortaglass4_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap30a1Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap30a1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75wallshortawindowpanes1Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatop75wallshortawindowpanes1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75windowatrim2Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatop75windowatrim2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75wallshortatrim2Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatop75wallshortatrim2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75wallshortaglass2Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatop75wallshortaglass2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgabot15dooratoptrim1Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgabot15dooratoptrim1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75wallshortawindowpanes2Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatop75wallshortawindowpanes2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgdooraframe1Mtl
+Material Color
+Ka 0.0563741 0.0581872 0.042987
+Kd 0.0563741 0.0581872 0.042987
+Ke 1 1 1
+Ks 0.00486365 0.00502007 0.00370868 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgdooraframe1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owallshortatrim3Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatopc90owallshortatrim3_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75wallshortaglass5Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatop75wallshortaglass5_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcapc90oa16Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcapc90oa16_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75wallshortawindowpanes3Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatop75wallshortawindowpanes3_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owallshortatrim1Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatopc90owallshortatrim1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop30wallshortaglass4Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatop30wallshortaglass4_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owallshortaglass1Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatopc90owallshortaglass1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owallshortawindowpanes1Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatopc90owallshortawindowpanes1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75windowatrim1Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatop75windowatrim1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75windowaglass4Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatop75windowaglass4_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75windowawindowpanes1Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatop75windowawindowpanes1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop30wallshortatrim4Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatop30wallshortatrim4_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75wallshortaglass3Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatop75wallshortaglass3_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75windowaglass1Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatop75windowaglass1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75wallshortatrim3Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatop75wallshortatrim3_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owallshortawindowpanes2Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatopc90owallshortawindowpanes2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owallshortawindowpanes4Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatopc90owallshortawindowpanes4_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owallshortaglass2Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatopc90owallshortaglass2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owallshortatrim2Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatopc90owallshortatrim2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop30wallshortatrim2Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatop30wallshortatrim2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75wallshortaglass6Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatop75wallshortaglass6_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap30a2Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap30a2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop30wallshortaglass2Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatop30wallshortaglass2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75wallshortaglass4Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatop75wallshortaglass4_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75wallshortatrim4Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatop75wallshortatrim4_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75wallshortawindowpanes4Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatop75wallshortawindowpanes4_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owallshortaglass5Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatopc90owallshortaglass5_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcapc90od3Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcapc90od3_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop30wallshortawindowpanes4Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatop30wallshortawindowpanes4_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop30wallshortawindowpanes3Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatop30wallshortawindowpanes3_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop30wallshortatrim3Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatop30wallshortatrim3_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop30wallshortaglass3Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatop30wallshortaglass3_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75windowatrim3Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatop75windowatrim3_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owindowaglass1Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatopc90owindowaglass1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owindowatrim1Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatopc90owindowatrim1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap75a14Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap75a14_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owallshortaglass3Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatopc90owallshortaglass3_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgdooraglass1Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgdooraglass1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75windowaglass2Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatop75windowaglass2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop30wallatrim1Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallatrim1_diff.png
+map_Kd Bldgatop30wallatrim1_diff.png
+map_d Bldgatop30wallatrim1_diff.png
+
+map_Bump Bldgatop30wallatrim1_nmap.png
+
+map_Ns Bldgatop30wallatrim1_spec.png
+
+map_Ke Bldgatop30wallatrim1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75windowawindowpanes2Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatop75windowawindowpanes2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owallshortatrim4Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatopc90owallshortatrim4_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop30wallaglass1Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatop30wallaglass1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owallshortawindowpanes5Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatopc90owallshortawindowpanes5_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75wallshortatrim5Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatop75wallshortatrim5_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75wallshortawindowpanes5Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatop75wallshortawindowpanes5_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgabotc90owindowatrim1Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgabotc90owindowatrim1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owallshortatrim5Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatopc90owallshortatrim5_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop30wallaglass2Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatop30wallaglass2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcapc90oa7Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcapc90oa7_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop30wallawindowpanes2Mtl
+Material Color
+Ka 0.88318 0.804559 0.579547
+Kd 0.88318 0.804559 0.579547
+Ke 1 1 1
+Ks 0.0761959 0.0694129 0.0500001 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatop30wallawindowpanes2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75wallshortatrim6Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatop75wallshortatrim6_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcapc90oa8Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcapc90oa8_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75wallshortawindowpanes6Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatop75wallshortawindowpanes6_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap75d3Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap75d3_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75windowawindowpanes3Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatop75windowawindowpanes3_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75windowaglass3Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatop75windowaglass3_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owindowawindowpanes2Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatopc90owindowawindowpanes2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owindowatrim2Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatopc90owindowatrim2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owindowaglass2Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatopc90owindowaglass2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owallshortatrim6Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatopc90owallshortatrim6_emap.png
+
+rbx_alphamode overlay
+
+newmtl Part1Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ks 7.09834e-05 7.09834e-05 7.09834e-05 
+
+d 1
+
+Ns 0
+
+map_Ka Part1_diff.png
+map_Kd Part1_diff.png
+map_d Part1_diff.png
+
+map_Bump Part1_nmap.png
+
+map_Ns Part1_spec.png
+
+newmtl Bldgatopc90owallshortaglass6Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatopc90owallshortaglass6_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owallshortawindowpanes6Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatopc90owallshortawindowpanes6_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgabot75wallatoptrim2Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgabot75wallatoptrim2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75wallshortaglass7Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatop75wallshortaglass7_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75wallshortatrim7Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatop75wallshortatrim7_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75wallshortawindowpanes7Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatop75wallshortawindowpanes7_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owallshortawindowpanes7Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatopc90owallshortawindowpanes7_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owallshortaglass7Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatopc90owallshortaglass7_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owallshortawindowpanes8Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatopc90owallshortawindowpanes8_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owallshortatrim8Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatopc90owallshortatrim8_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owallshortaglass8Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatopc90owallshortaglass8_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75wallshortaglass8Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatop75wallshortaglass8_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75wallshortatrim8Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatop75wallshortatrim8_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgaddonwindowunita1Mtl
+Material Color
+Ka 0.659224 0.523443 0.311181
+Kd 0.659224 0.523443 0.311181
+Ke 1 1 1
+Ks 0.0568742 0.0451598 0.0268469 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgaddonwindowunita1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75wallshortawindowpanes8Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatop75wallshortawindowpanes8_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owindowawindowpanes3Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatopc90owindowawindowpanes3_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owindowatrim3Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatopc90owindowatrim3_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owindowaglass3Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatopc90owindowaglass3_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap30a7Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap30a7_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcapc90od2Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcapc90od2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75windowatrim4Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatop75windowatrim4_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatop75windowawindowpanes4Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatop75windowawindowpanes4_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owindowaglass4Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgatopc90owindowaglass4_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgaddonwindowunita5Mtl
+Material Color
+Ka 0.659224 0.523443 0.311181
+Kd 0.659224 0.523443 0.311181
+Ke 1 1 1
+Ks 0.0568742 0.0451598 0.0268469 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgaddonwindowunita5_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owindowawindowpanes4Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgatopc90owindowawindowpanes4_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgatopc90owindowatrim4Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgatopc90owindowatrim4_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgabot75wallawall1Mtl
+Material Color
+Ka 0.306635 0.254916 0.25084
+Kd 0.306635 0.254916 0.25084
+Ks 0.0192398 0.0159947 0.015739 
+
+d 1
+
+Ns 0
+
+map_Ka Bldgatop30wallshortawall1_diff.png
+map_Kd Bldgatop30wallshortawall1_diff.png
+map_d Bldgatop30wallshortawall1_diff.png
+
+map_Bump Bldgatop30wallshortawall1_nmap.png
+
+map_Ns Bldgatop30wallshortawall1_spec.png
+
+newmtl Bldgabot75wallatoptrim1Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgabot75wallatoptrim1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgbbot15doorbtoptrim1Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgbbot15doorbtoptrim1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgbbot15doorbglass1Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgbbot15doorbglass1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgbbot15doorbtrim1Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgbbot15doorbtrim1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgabotc90owindowaglass1Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgabotc90owindowaglass1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgabotc90owindowawindowpanes1Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgabotc90owindowawindowpanes1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgabotc90owindowatoptrim1Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgabotc90owindowatoptrim1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgabot15wallatoptrim1Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgabot15wallatoptrim1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgabotc90owindowaglass2Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgabotc90owindowaglass2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgabotc90owindowawindowpanes2Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgabotc90owindowawindowpanes2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgabotc90owindowatrim2Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgabotc90owindowatrim2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgabotc90owindowatoptrim2Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgabotc90owindowatoptrim2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgabot15dooraglass1Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgabot15dooraglass1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcapc90oa3Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcapc90oa3_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgabotc90owindowaglass3Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgabotc90owindowaglass3_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgabotc90owindowawindowpanes3Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgabotc90owindowawindowpanes3_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap75d4Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap75d4_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgabotc90owindowatrim3Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgabotc90owindowatrim3_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgabotc90owindowatoptrim3Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgabotc90owindowatoptrim3_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgabotc90owindowawindowpanes4Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ke 1 1 1
+Ks 0.000223091 0.000223091 0.000223091 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgabotc90owindowawindowpanes4_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgabotc90owindowatoptrim4Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgabotc90owindowatoptrim4_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgabotc90owindowatrim4Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgabotc90owindowatrim4_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgabot15wallatoptrim2Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgabot15wallatoptrim2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgbbot15dooratrim1Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ke 1 1 1
+Ks 0.00872625 0.00601567 0.00441053 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgbbot15dooratrim1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgbbot15dooratoptrim1Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgbbot15dooratoptrim1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgbbot15dooraglass1Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgbbot15dooraglass1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgdooraframe2Mtl
+Material Color
+Ka 0.0563741 0.0581872 0.042987
+Kd 0.0563741 0.0581872 0.042987
+Ke 1 1 1
+Ks 0.00486365 0.00502007 0.00370868 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgdooraframe2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgdooraglass2Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgdooraglass2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap75a4Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap75a4_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgdooraframe3Mtl
+Material Color
+Ka 0.0563741 0.0581872 0.042987
+Kd 0.0563741 0.0581872 0.042987
+Ke 1 1 1
+Ks 0.00486365 0.00502007 0.00370868 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgdooraframe3_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgdooraglass3Mtl
+Material Color
+Ka 0.334458 0.867136 1
+Kd 0.334458 0.867136 1
+Ke 1 1 1
+Ks 0.0288552 0.0748117 0.0862745 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortaglass1_diff.png
+map_Kd Bldgatop30wallshortaglass1_diff.png
+map_d Bldgatop30wallshortaglass1_diff.png
+
+map_Bump Bldgatop30wallshortaglass1_nmap.png
+
+map_Ns Bldgatop30wallshortaglass1_spec.png
+
+map_Ke Bldgdooraglass3_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap75a1Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap75a1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcapc90oa4Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcapc90oa4_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap75a2Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap75a2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap75a3Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap75a3_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap30a3Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap30a3_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcapc90oa1Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcapc90oa1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap75a5Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap75a5_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcapc90oa2Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcapc90oa2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcapc90od1Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcapc90od1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap75a6Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap75a6_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap75a7Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap75a7_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap75d1Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap75d1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap75d2Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap75d2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcapc90oa5Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcapc90oa5_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcapc90oa6Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcapc90oa6_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap75a8Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap75a8_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap75a9Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap75a9_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap75a10Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap75a10_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcapc90od4Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcapc90od4_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap75a11Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap75a11_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcapc90oa9Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcapc90oa9_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap30a4Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap30a4_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap30d1Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap30d1_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap30a5Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap30a5_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcapc90oa10Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcapc90oa10_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcapc90oa11Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcapc90oa11_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcapc90oa12Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcapc90oa12_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap30a6Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap30a6_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap75a12Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap75a12_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcapc90oa13Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcapc90oa13_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap30d2Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap30d2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcapc90oa14Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcapc90oa14_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcapc90oa15Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcapc90oa15_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap75a13Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap75a13_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap30a8Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap30a8_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap75a15Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap75a15_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgcap75a16Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ke 1 1 1
+Ks 0.018294 0.0119941 0.00398147 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortatrim1_diff.png
+map_Kd Bldgatop30wallshortatrim1_diff.png
+map_d Bldgatop30wallshortatrim1_diff.png
+
+map_Bump Bldgatop30wallshortatrim1_nmap.png
+
+map_Ns Bldgatop30wallshortatrim1_spec.png
+
+map_Ke Bldgcap75a16_emap.png
+
+rbx_alphamode overlay
+
+newmtl Part2Mtl
+Material Color
+Ka 0.121986 0.124741 0.0915184
+Kd 0.121986 0.124741 0.0915184
+Ks 0.00334863 0.00342426 0.00251227 
+
+d 1
+
+Ns 0
+
+map_Ka Bldgatop30wallshortawall2_diff.png
+map_Kd Bldgatop30wallshortawall2_diff.png
+map_d Bldgatop30wallshortawall2_diff.png
+
+newmtl Bldgaddonwindowunita2Mtl
+Material Color
+Ka 0.659224 0.523443 0.311181
+Kd 0.659224 0.523443 0.311181
+Ke 1 1 1
+Ks 0.0568742 0.0451598 0.0268469 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgaddonwindowunita2_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgaddonwindowunita3Mtl
+Material Color
+Ka 0.88318 0.804559 0.579547
+Kd 0.88318 0.804559 0.579547
+Ke 1 1 1
+Ks 0.0761959 0.0694129 0.0500001 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgaddonwindowunita3_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgaddonwindowunita4Mtl
+Material Color
+Ka 0.659224 0.523443 0.311181
+Kd 0.659224 0.523443 0.311181
+Ke 1 1 1
+Ks 0.0568742 0.0451598 0.0268469 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgaddonwindowunita4_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgaddonwindowunita6Mtl
+Material Color
+Ka 0.659224 0.523443 0.311181
+Kd 0.659224 0.523443 0.311181
+Ke 1 1 1
+Ks 0.0568742 0.0451598 0.0268469 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgaddonwindowunita6_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgaddonwindowunita7Mtl
+Material Color
+Ka 0.88318 0.804559 0.579547
+Kd 0.88318 0.804559 0.579547
+Ke 1 1 1
+Ks 0.0761959 0.0694129 0.0500001 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgaddonwindowunita7_emap.png
+
+rbx_alphamode overlay
+
+newmtl Bldgaddonwindowunita8Mtl
+Material Color
+Ka 0.659224 0.523443 0.311181
+Kd 0.659224 0.523443 0.311181
+Ke 1 1 1
+Ks 0.0568742 0.0451598 0.0268469 
+
+d 1
+
+Ns 255
+
+map_Ka Bldgatop30wallshortawindowpanes1_diff.png
+map_Kd Bldgatop30wallshortawindowpanes1_diff.png
+map_d Bldgatop30wallshortawindowpanes1_diff.png
+
+map_Bump Bldgatop30wallshortawindowpanes1_nmap.png
+
+map_Ns Bldgatop30wallshortawindowpanes1_spec.png
+
+map_Ke Bldgaddonwindowunita8_emap.png
+
+rbx_alphamode overlay
+
