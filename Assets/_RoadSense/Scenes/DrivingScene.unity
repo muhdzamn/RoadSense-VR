@@ -3275,16 +3275,12 @@ PrefabInstance:
       value: Road_Straight_01
       objectReference: {fileID: 0}
     - target: {fileID: 7770945907480410901, guid: 92c2c47180806464592a5b11c5602d8d, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 2.4112618
-      objectReference: {fileID: 0}
-    - target: {fileID: 7770945907480410901, guid: 92c2c47180806464592a5b11c5602d8d, type: 3}
       propertyPath: m_LocalPosition.x
       value: -88.8
       objectReference: {fileID: 0}
     - target: {fileID: 7770945907480410901, guid: 92c2c47180806464592a5b11c5602d8d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.1
       objectReference: {fileID: 0}
     - target: {fileID: 7770945907480410901, guid: 92c2c47180806464592a5b11c5602d8d, type: 3}
       propertyPath: m_LocalPosition.z
