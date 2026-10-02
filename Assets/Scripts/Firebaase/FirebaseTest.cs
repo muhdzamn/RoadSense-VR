@@ -1,3 +1,4 @@
+#if UNITY_EDITOR && ROADSENSE_ENABLE_FIREBASE_DIAGNOSTIC
 using System.Collections.Generic;
 using UnityEngine;
 using Firebase;
@@ -67,3 +68,4 @@ public class FirebaseTest : MonoBehaviour
             });
     }
 }
+#endif

@@ -67,6 +67,13 @@ namespace RoadSense.Training
         public TrailRenderer[] skidmarkTrails;
 
         // Public Telemetry Properties
+        public event Action VehicleReset;
+        public event Action VehicleCollision;
+        private void OnCollisionEnter(Collision collision)
+        {
+            foreach (var contact in collision.contacts)
+                if (contact.normal.y < 0.5f) { VehicleCollision?.Invoke(); break; }
+        }
         public float SpeedKmh { get; private set; }
         public float SpeedMph => SpeedKmh * 0.621371f;
         public float EngineRpm { get; private set; } = 900f;
@@ -657,6 +664,7 @@ SetupRigidbodyProperties();
 
         public void ResetVehicle()
         {
+            VehicleReset?.Invoke();
             if (body == null) return;
 
             body.linearVelocity = Vector3.zero;

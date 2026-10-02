@@ -23,3 +23,17 @@
 /DirectML.dll
 /dstorage.dll
 /dstoragecore.dll
+# Private configuration and ephemeral credentials
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.pem
+*.key
+*service-account*.json
+*serviceAccount*.json
+*credentials*.json
+*secrets*.json
+*.queue
+/IntegrationTestResults/

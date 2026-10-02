@@ -6,14 +6,8 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/_RoadSense/Scenes/LoginScene.unity
-    guid: 7011e48923b67a04aa34517b51812a87
-  - enabled: 1
-    path: Assets/_RoadSense/Scenes/MainMenuScene.unity
-    guid: 150ee9b1a9c273644940c1ac16f086ff
-  - enabled: 1
-    path: Assets/_RoadSense/Scenes/DrivingScene.unity
-    guid: 6b420103477ff174caccb686bd3ccb0a
+    path: Assets/_RoadSense/Scenes/RoadSenseTrainingScene.unity
+    guid: 874c3ea6df5b1aa46a1ad6a49d9f01f4
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

@@ -17,9 +17,12 @@ namespace RoadSense.Training
         public bool MainGreen { get; private set; }
         public bool SideGreen { get; private set; }
 
+        private float assessmentStart = -1f;
+        public void BeginAssessment() { assessmentStart = Time.time; }
+
         private void Update()
         {
-            float phase = Time.timeSinceLevelLoad % 40f;
+            float phase = assessmentStart >= 0 ? (Time.time - assessmentStart + 21f) % 40f : Time.timeSinceLevelLoad % 40f;
             MainGreen = phase < 17f;
             SideGreen = phase >= 21f && phase < 36f;
             bool mainYellow = phase >= 17f && phase < 20f;
