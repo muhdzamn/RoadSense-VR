@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="3" result="Passed" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-10-01 19:14:39Z" end-time="2026-10-01 19:14:39Z" duration="0.0515434">
+  <test-suite type="TestSuite" id="1000" name="RoadSense-VR" fullname="RoadSense-VR" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-10-01 19:14:39Z" end-time="2026-10-01 19:14:39Z" duration="0.051543" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1022" name="RoadSense.Tests.dll" fullname="C:/RoadSense-VR/Library/ScriptAssemblies/RoadSense.Tests.dll" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-10-01 19:14:39Z" end-time="2026-10-01 19:14:39Z" duration="0.043939" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="16552" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="IntegrationTests" fullname="IntegrationTests" classname="IntegrationTests" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-10-01 19:14:39Z" end-time="2026-10-01 19:14:39Z" duration="0.041883" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1017" name="DpapiRoundTripDoesNotStorePlainCredential" fullname="IntegrationTests.DpapiRoundTripDoesNotStorePlainCredential" methodname="DpapiRoundTripDoesNotStorePlainCredential" classname="IntegrationTests" runstate="Runnable" seed="342799039" result="Passed" start-time="2026-10-01 19:14:39Z" end-time="2026-10-01 19:14:39Z" duration="0.022104" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1019" name="ResultDetailsMatchesBackendObjectContract" fullname="IntegrationTests.ResultDetailsMatchesBackendObjectContract" methodname="ResultDetailsMatchesBackendObjectContract" classname="IntegrationTests" runstate="Runnable" seed="800819427" result="Passed" start-time="2026-10-01 19:14:39Z" end-time="2026-10-01 19:14:39Z" duration="0.001304" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1018" name="ResultIncludesNullReactionAndNoClientScore" fullname="IntegrationTests.ResultIncludesNullReactionAndNoClientScore" methodname="ResultIncludesNullReactionAndNoClientScore" classname="IntegrationTests" runstate="Runnable" seed="1706114730" result="Passed" start-time="2026-10-01 19:14:39Z" end-time="2026-10-01 19:14:39Z" duration="0.000446" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Saving results to: C:/Users/zamqt/AppData/LocalLow/DefaultCompany/RoadSense-VR\TestResults.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
