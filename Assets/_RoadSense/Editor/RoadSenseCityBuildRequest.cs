@@ -29,6 +29,30 @@ namespace RoadSense.CityDesign.Editor
                     case "build": RoadSenseCityBuilder.Build(); break;
                     case "validate": RoadSenseCityReview.Validate(); break;
                     case "capture": RoadSenseCityReview.Capture(); break;
+                    case "inspect-roads": RoadSurfaceSmoothing.Inspect("before"); break;
+                    case "smooth-roads": RoadSurfaceSmoothing.Apply(); break;
+                    case "inspect-environment": RoadEnvironmentInspection.Inspect(); break;
+                    case "populate-environment": EnvironmentPopulate.Populate(); break;
+                    case "repair-environment": UnityEditor.SceneManagement.EditorSceneManager.OpenScene("Assets/_RoadSense/Scenes/latestscene.unity"); RoadEnvironmentRepair.Apply(); break;
+                    case "validate-environment": RoadEnvironmentRepair.Validate(); break;
+                    case "review-environment": RoadEnvironmentReview.Reopen(); break;
+                    case "refine-environment": RoadEnvironmentRepair.Refine(); break;
+                    case "finish-environment": RoadEnvironmentRepair.FinishJoins(); break;
+                    case "detail-environment": RoadEnvironmentRepair.Detail(); break;
+                    case "play-environment": RoadEnvironmentPlayCheck.Run(); break;
+                    case "setup-porsche": PorscheSetup.Build(); break;
+                    case "resize-porsche": PorscheSetup.ResizeAndSave(); break;
+                    case "appearance-porsche": PorscheSetup.Appearance(); break;
+                    case "reopen-latest": UnityEditor.SceneManagement.EditorSceneManager.OpenScene("Assets/_RoadSense/Scenes/latestscene.unity"); break;
+                    case "play-porsche": PorschePlayCheck.Run(); break;
+                    case "play-scenario": ScenarioSelectionPlayCheck.Run(); break;
+                    case "clear-scenario-pending": UnityEditor.SessionState.SetBool("ScenarioSelectionPlayCheck.pending", false); break;
+                    case "review-porsche": PorscheSetup.Review(); break;
+                    case "fix-porsche-winding": PorscheSetup.FixWinding(); break;
+                    case "scan-environment": RoadEnvironmentReview.Scan(); break;
+                    case "clear-parking": RoadEnvironmentRepair.ClearParking(); break;
+                    case "clear-trees": RoadEnvironmentRepair.RemoveBlockedTrees(); break;
+                    case "save-environment": RoadEnvironmentRepair.Validate(); UnityEditor.SceneManagement.EditorSceneManager.SaveScene(UnityEngine.SceneManagement.SceneManager.GetActiveScene()); RoadEnvironmentReview.Probe(); RoadEnvironmentReview.Capture(); break;
                     default: throw new InvalidOperationException("Unknown city command: " + command);
                 }
                 File.WriteAllText("Logs/CityRedesign/request-result.txt", command + " completed " + DateTime.Now.ToString("s"));
@@ -36,7 +60,7 @@ namespace RoadSense.CityDesign.Editor
             catch (Exception e)
             {
                 // Avoid repeatedly attempting an unreadable or undeletable request.
-                nextCheck = double.PositiveInfinity;
+                nextCheck = EditorApplication.timeSinceStartup + 2;
                 try
                 {
                     Directory.CreateDirectory("Logs/CityRedesign");
