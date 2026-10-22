@@ -910,7 +910,13 @@ PlayerSettings:
   XboxOneXTitleMemory: 8
   XboxOneOverrideIdentityName: 
   XboxOneOverrideIdentityPublisher: 
-  cloudServicesEnabled: {}
+  cloudServicesEnabled:
+    Build: 0
+    Game Performance: 0
+    Legacy Analytics: 0
+    Purchasing: 0
+    UDP: 0
+    Unity Ads: 0
   luminIcon:
     m_Name: 
     m_ModelFolderPath: 
@@ -933,11 +939,11 @@ PlayerSettings:
   activeInputHandler: 1
   windowsGamepadBackendHint: 0
   enableDirectStorage: 0
-  cloudProjectId: b3d30308-1363-437b-a801-2f2377fee83a
+  cloudProjectId: 0b689830-0a75-483f-9e15-9d05f7eb667e
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
   projectName: RoadSense-VR
-  organizationId: unity_e42f0e3bd2b7410dcbb1
+  organizationId: german-malaysian-institute-d5e8feda-32cb-4ced-9e84-20b24c6daeb1
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
   hmiLoadingImage: {fileID: 0}
