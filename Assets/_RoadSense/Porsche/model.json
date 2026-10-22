@@ -1,0 +1,1737 @@
+{
+  "source": "Assets/_RoadSense/Models/Vehicles/porsche-992-gt3-rs/source/1300 099999.glb",
+  "groups": [
+    {
+      "name": "Body",
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min": [
+        -1.0134739875793457,
+        0.09578067064285278,
+        -2.324944019317627
+      ],
+      "max": [
+        1.0134739875793457,
+        1.3287670612335205,
+        2.2447509765625
+      ],
+      "vertices": 301089
+    },
+    {
+      "name": "FL",
+      "center": [
+        -0.725061684846878,
+        0.3475015461444855,
+        1.201442539691925
+      ],
+      "min": [
+        -0.9387140870094299,
+        -0.0008519887924194336,
+        0.8530889749526978
+      ],
+      "max": [
+        -0.5114092826843262,
+        0.6958550810813904,
+        1.5497961044311523
+      ],
+      "vertices": 16443
+    },
+    {
+      "name": "FR",
+      "center": [
+        0.7250912487506866,
+        0.3475015461444855,
+        1.201442539691925
+      ],
+      "min": [
+        0.5114684104919434,
+        -0.0008519887924194336,
+        0.8530889749526978
+      ],
+      "max": [
+        0.9387140870094299,
+        0.6958550810813904,
+        1.5497961044311523
+      ],
+      "vertices": 9041
+    },
+    {
+      "name": "RL",
+      "center": [
+        -0.7210677564144135,
+        0.3474949896335602,
+        -1.2506215274333954
+      ],
+      "min": [
+        -0.9490973353385925,
+        -0.0006420016288757324,
+        -1.5987579822540283
+      ],
+      "max": [
+        -0.4930381774902344,
+        0.6956319808959961,
+        -0.9024850726127625
+      ],
+      "vertices": 15813
+    },
+    {
+      "name": "RR",
+      "center": [
+        0.7211304605007172,
+        0.3474949896335602,
+        -1.2506215274333954
+      ],
+      "min": [
+        0.4931635856628418,
+        -0.0006420016288757324,
+        -1.5987579822540283
+      ],
+      "max": [
+        0.9490973353385925,
+        0.6956319808959961,
+        -0.9024850726127625
+      ],
+      "vertices": 9377
+    }
+  ],
+  "materials": [
+    {
+      "name": "black.004",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_2.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.042",
+      "color": [
+        0.2541521489620209,
+        0.23839764297008514,
+        0.162029430270195,
+        1
+      ],
+      "metallic": 1,
+      "smoothness": 0.5,
+      "image": "",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.049",
+      "color": [
+        1,
+        0.1946178823709488,
+        0,
+        1
+      ],
+      "metallic": 1,
+      "smoothness": 0.800000011920929,
+      "image": "",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.020",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.699999988079071,
+      "image": "Texture_3.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "black",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_1.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.015",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_5.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "glass",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_7.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "por_911gt3_21_doortags_diff",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0,
+      "image": "Texture_8.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.023",
+      "color": [
+        0.012320253998041153,
+        0.012320253998041153,
+        0.012320253998041153,
+        1
+      ],
+      "metallic": 0.30000001192092896,
+      "smoothness": 0.7999999970197678,
+      "image": "",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "badge_d",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0,
+      "image": "Texture_9.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "glasslabel",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0,
+      "image": "Texture_10.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "black.003",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_2.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "red_90_percent_alpha",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_12.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "black.002",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_2.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.044",
+      "color": [
+        0.2541521489620209,
+        0.23839764297008514,
+        0.162029430270195,
+        1
+      ],
+      "metallic": 1,
+      "smoothness": 0.5,
+      "image": "",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.021",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.699999988079071,
+      "image": "Texture_3.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "chrome",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_14.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "dinghyblack",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0,
+      "image": "Texture_4.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "interior_d",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0,
+      "image": "Texture_17.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.033",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_18.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "black2",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_19.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.053",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_20.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.012",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_21.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "ptn_leather_006_diff",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_24.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "interior_d.001",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0,
+      "image": "Texture_17.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.011",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_25.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.010",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_26.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "fabric_alcantara_001_basecolordarker",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_28.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "grooved_plastic100x100f_color",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_30.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "black2.001",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_31.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.002",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.19999998807907104,
+      "image": "Texture_32.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.036",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_33.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "interior_e",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0,
+      "image": "Texture_34.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "porsche_911gt3_2022_grille3a_diffuseaoso",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_36.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "white",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_37.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "dash1",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0,
+      "image": "Texture_38.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "gps",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0,
+      "image": "Texture_39.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "dash1.001",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_40.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "por_992_19_rpm",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_41.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "ga3at-recov27er5d-recovered-4recovered",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0,
+      "image": "Texture_42.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "dash1.002",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_40.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "dash5",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_43.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "interior_d.003",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_44.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.013",
+      "color": [
+        0.013457240536808968,
+        0.013457240536808968,
+        0.013457240536808968,
+        1
+      ],
+      "metallic": 1,
+      "smoothness": 0.699999988079071,
+      "image": "",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.014",
+      "color": [
+        0.013457240536808968,
+        0.013457240536808968,
+        0.013457240536808968,
+        1
+      ],
+      "metallic": 1,
+      "smoothness": 0.699999988079071,
+      "image": "",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "black.001",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_2.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.035",
+      "color": [
+        0.6320933699607849,
+        0.6320933699607849,
+        0.6320933699607849,
+        1
+      ],
+      "metallic": 1,
+      "smoothness": 0.699999988079071,
+      "image": "",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "dinghyblack.001",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_46.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "porsche-logo-png-transparentwhite [SECONDARY]",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0,
+      "image": "Texture_47.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "script_rt_dials_banshee",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_48.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.043",
+      "color": [
+        0.2541521489620209,
+        0.23839764297008514,
+        0.162029430270195,
+        1
+      ],
+      "metallic": 1,
+      "smoothness": 0.5,
+      "image": "",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.048",
+      "color": [
+        1,
+        0.1946178823709488,
+        0,
+        1
+      ],
+      "metallic": 1,
+      "smoothness": 0.800000011920929,
+      "image": "",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "carbon",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_50.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "bumpsb",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_51.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "por_911gt3_21_int_stitching_opac [SECONDARY]",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0,
+      "image": "Texture_25.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.037",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_26.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "leather [DASHBOARD]",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_5.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.050",
+      "color": [
+        0.2541521489620209,
+        0.23839764297008514,
+        0.162029430270195,
+        1
+      ],
+      "metallic": 1,
+      "smoothness": 0.5,
+      "image": "",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.051",
+      "color": [
+        1,
+        0.1946178823709488,
+        0,
+        1
+      ],
+      "metallic": 1,
+      "smoothness": 0.800000011920929,
+      "image": "",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.038",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_26.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "light_diff",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_55.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "metal037_2k_color",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_58.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "vehicle_generic_smallspecmap [PRIMARY]",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "smoothness": 0,
+      "image": "Texture_59.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.026",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.699999988079071,
+      "image": "Texture_3.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "red1",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_60.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.046",
+      "color": [
+        0.2541521489620209,
+        0.23839764297008514,
+        0.162029430270195,
+        1
+      ],
+      "metallic": 1,
+      "smoothness": 0.5,
+      "image": "",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.052",
+      "color": [
+        1,
+        0.1946178823709488,
+        0,
+        1
+      ],
+      "metallic": 1,
+      "smoothness": 0.800000011920929,
+      "image": "",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.024",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.699999988079071,
+      "image": "Texture_3.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "metal-background-texture-titanium-sheet-260nw-722383384",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_61.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "iced tail lights",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_62.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "black_20_percent_alpha",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_63.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "screw2",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0,
+      "image": "Texture_64.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "calliperzone_d",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_65.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "vehicle_generic_smallspecmap [SECONDARY]",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "smoothness": 0,
+      "image": "Texture_59.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.016",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_66.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.017",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_66.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "orangetrans90_percent2",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_68.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "plastic_skin",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_69.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "vehicle_generic_smallspecmap",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_59.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "rgba727473ff",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_2.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "undercarriage_001_diff",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_70.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "white_50_percent_alpha",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_71.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "white_90_percent_alpha",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_73.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.034",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_18.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.007",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_26.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "vehicle_generic_smallspecmap [SECONDARY].001",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0,
+      "image": "Texture_6.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.004",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_32.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.006",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_33.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.040",
+      "color": [
+        0.4677838981151581,
+        0.2541521489620209,
+        0.04666510224342346,
+        1
+      ],
+      "metallic": 1,
+      "smoothness": 0.5,
+      "image": "",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "mic_black",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_76.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "metal_detail_rim",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_77.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "black2.002",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_78.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "metal_detail_5",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_79.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.019",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_80.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.047",
+      "color": [
+        0.4677838981151581,
+        0.2541521489620209,
+        0.04666510224342346,
+        1
+      ],
+      "metallic": 1,
+      "smoothness": 0.5,
+      "image": "",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.018",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_80.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "glasswindows2.001",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0,
+      "image": "Texture_81.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "glasswindows2",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_82.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "PPorsche_911GT2_1993BadgeA_Material1",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.6994307041168213,
+      "smoothness": 0.4102839231491089,
+      "image": "Texture_84.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.056",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_66.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "vehicle_generic_smallspecmap [SECONDARY].004",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "smoothness": 0,
+      "image": "Texture_59.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.054",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_80.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "mic_black.001",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_76.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.055",
+      "color": [
+        0.4677838981151581,
+        0.2541521489620209,
+        0.04666510224342346,
+        1
+      ],
+      "metallic": 1,
+      "smoothness": 0.5,
+      "image": "",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.059",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_66.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "vehicle_generic_smallspecmap [SECONDARY].005",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "smoothness": 0,
+      "image": "Texture_59.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.057",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_80.png",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "mic_black.002",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "image": "Texture_76.png",
+      "transparent": true,
+      "cutout": false,
+      "doubleSided": true
+    },
+    {
+      "name": "Material.058",
+      "color": [
+        0.4677838981151581,
+        0.2541521489620209,
+        0.04666510224342346,
+        1
+      ],
+      "metallic": 1,
+      "smoothness": 0.5,
+      "image": "",
+      "transparent": false,
+      "cutout": false,
+      "doubleSided": true
+    }
+  ]
+}

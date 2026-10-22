@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Failed(Child)" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-10-01 19:11:19Z" end-time="2026-10-01 19:11:19Z" duration="0.0808331">
+  <test-suite type="TestSuite" id="1000" name="RoadSense-VR" fullname="RoadSense-VR" runstate="Runnable" testcasecount="18" result="Failed" site="Child" start-time="2026-10-01 19:11:19Z" end-time="2026-10-01 19:11:19Z" duration="0.080833" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1022" name="RoadSense.Tests.dll" fullname="C:/RoadSense-VR/Library/ScriptAssemblies/RoadSense.Tests.dll" runstate="Runnable" testcasecount="18" result="Failed" site="Child" start-time="2026-10-01 19:11:19Z" end-time="2026-10-01 19:11:19Z" duration="0.052212" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="33000" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestFixture" id="1001" name="IntegrationTests" fullname="IntegrationTests" classname="IntegrationTests" runstate="Runnable" testcasecount="18" result="Failed" site="Child" start-time="2026-10-01 19:11:19Z" end-time="2026-10-01 19:11:19Z" duration="0.049490" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-case id="1019" name="ResultDetailsMatchesBackendObjectContract" fullname="IntegrationTests.ResultDetailsMatchesBackendObjectContract" methodname="ResultDetailsMatchesBackendObjectContract" classname="IntegrationTests" runstate="Runnable" seed="777718079" result="Failed" start-time="2026-10-01 19:11:19Z" end-time="2026-10-01 19:11:19Z" duration="0.019860" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[  Expected: String containing ""resultDetails":{"reason":"passed hazard before stop"}"
+  But was:  "{"submissionId":"","status":"","resultDetails":"passed hazard before stop","durationSeconds":0.0,"approachSpeed":0.0,"errorsCount":0,"objectivesCompleted":0,"objectivesTotal":0,"resultVersion":1,"reactionTime":null}"
+]]></message>
+            <stack-trace><![CDATA[at IntegrationTests.ResultDetailsMatchesBackendObjectContract () [0x0003d] in C:\RoadSense-VR\Assets\_RoadSense\Tests\Editor\IntegrationTests.cs:39
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[Saving results to: C:/Users/zamqt/AppData/LocalLow/DefaultCompany/RoadSense-VR\TestResults.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
