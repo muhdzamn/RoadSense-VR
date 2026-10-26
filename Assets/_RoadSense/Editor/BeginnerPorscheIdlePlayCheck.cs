@@ -1,0 +1,28 @@
+#if UNITY_EDITOR
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using RoadSense.Sim;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.LowLevel;
+using UnityEngine.UI;
+using UnityEngine.SceneManagement;
+
+[InitializeOnLoad]
+public static class BeginnerPorscheIdlePlayCheck
+{
+    const string Prefix="BeginnerPorscheIdlePlayCheck.",ScenePath="Assets/_RoadSense/Scenes/driving.unity";
+    [Serializable] sealed class Report{public string status;public bool passed,startupHold,idleHold,forwardDrive,idleRebrake,resetHold,reverseDrive,brakeInput,deadzone,cleanup;public float idleDrift,reverseSpeed,driveSample,motorSample,brakeSample;public bool keyPressed,spacePressed,carEnabled;public List<string> failures=new();}
+    static Report report;static int phase;static float since;static double deadline;static bool Pending=>SessionState.GetBool(Prefix+"pending",false);
+    static BeginnerPorscheIdlePlayCheck(){EditorApplication.playModeStateChanged+=Changed;EditorApplication.update+=Tick;if(Pending){report=JsonUtility.FromJson<Report>(SessionState.GetString(Prefix+"report",""));deadline=EditorApplication.timeSinceStartup+60;}}
+    public static void Run(){EditorSceneManager.OpenScene(ScenePath,OpenSceneMode.Single);report=new Report{status="running"};SessionState.SetBool(Prefix+"pending",true);deadline=EditorApplication.timeSinceStartup+60;Save();EditorApplication.isPlaying=true;}
+    static void Changed(PlayModeStateChange s){if(!Pending)return;if(s==PlayModeStateChange.EnteredPlayMode){phase=0;since=Time.time;}if(s==PlayModeStateChange.EnteredEditMode){report.cleanup=SceneManager.GetActiveScene().path==ScenePath;report.passed=report.failures.Count==0&&report.cleanup&&report.startupHold&&report.idleHold&&report.forwardDrive&&report.idleRebrake&&report.resetHold&&report.reverseDrive&&report.brakeInput&&report.deadzone;report.status=report.passed?"passed":"failed";SessionState.SetBool(Prefix+"pending",false);Save();}}
+    static Button B(string n)=>Resources.FindObjectsOfTypeAll<Button>().FirstOrDefault(b=>b&&b.gameObject.name==n);
+    static void Tick(){if(!Pending||!EditorApplication.isPlaying)return;if(EditorApplication.timeSinceStartup>deadline){report.failures.Add("watchdog");Finish();return;}try{if(Keyboard.current==null)InputSystem.AddDevice<Keyboard>();var car=UnityEngine.Object.FindAnyObjectByType<BeginnerPorsche>(FindObjectsInactive.Include);if(!car)return;if(phase==0){var b=B("Reverse Parking Button");if(!b)return;b.onClick.Invoke();phase=1;since=Time.time;}else if(phase==1){if(Time.time-since<1.2f)return;report.startupHold=car.wheels.All(w=>w.motorTorque==0&&w.brakeTorque==2200f)&&car.Drive==0;report.idleDrift=car.SpeedKmh;report.idleHold=report.startupHold&&report.idleDrift<2f;InputSystem.QueueStateEvent(Keyboard.current,new KeyboardState(Key.W));phase=2;since=Time.time;}else if(phase==2){if(Time.time-since<1f)return;report.keyPressed=Keyboard.current.wKey.isPressed;report.carEnabled=car.enabled;report.driveSample=car.Drive;report.motorSample=car.wheels[0].motorTorque;report.brakeSample=car.wheels[0].brakeTorque;report.forwardDrive=car.Drive>.2f&&car.wheels.Any(w=>w.motorTorque>0)&&car.wheels.All(w=>w.brakeTorque==0);InputSystem.QueueStateEvent(Keyboard.current,new KeyboardState());phase=3;since=Time.time;}else if(phase==3){if(Time.time-since<.2f)return;report.idleRebrake=car.Drive==0&&car.wheels.All(w=>w.motorTorque==0&&w.brakeTorque==2200f);car.ResetVehicle();report.resetHold=car.wheels.All(w=>w.motorTorque==0&&w.brakeTorque==2200f)&&car.Drive==0;InputSystem.QueueStateEvent(Keyboard.current,new KeyboardState(Key.R));phase=4;since=Time.time;}else if(phase==4){if(Time.time-since<.1f)return;InputSystem.QueueStateEvent(Keyboard.current,new KeyboardState(Key.S));phase=5;since=Time.time;}else if(phase==5){if(Time.time-since<1f)return;report.reverseDrive=car.ReverseGearSelected&&car.Drive<-.2f&&car.wheels.Any(w=>w.motorTorque<0)&&car.wheels.All(w=>w.brakeTorque==0);report.reverseSpeed=car.ForwardSpeed;InputSystem.QueueStateEvent(Keyboard.current,new KeyboardState(Key.Space));phase=6;since=Time.time;}else if(phase==6){if(Time.time-since<.1f)return;report.spacePressed=Keyboard.current.spaceKey.isPressed;report.brakeInput=car.BrakeInputActive&&car.wheels.All(w=>w.motorTorque==0&&w.brakeTorque==3000f);var method=typeof(BeginnerPorsche).GetMethod("FixedUpdate",System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.NonPublic);typeof(BeginnerPorsche).GetField("driveInput",System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.NonPublic).SetValue(car,.04f);method.Invoke(car,null);report.deadzone=car.wheels.All(w=>w.motorTorque==0&&w.brakeTorque==2200f);report.failures.AddRange(new[]{(nameof(report.startupHold),report.startupHold),(nameof(report.idleHold),report.idleHold),(nameof(report.forwardDrive),report.forwardDrive),(nameof(report.idleRebrake),report.idleRebrake),(nameof(report.resetHold),report.resetHold),(nameof(report.reverseDrive),report.reverseDrive),(nameof(report.brakeInput),report.brakeInput),(nameof(report.deadzone),report.deadzone)}.Where(x=>!x.Item2).Select(x=>x.Item1));Finish();}Save();}catch(Exception x){report.failures.Add(x.ToString());Finish();}}
+    static void Finish(){report.status="cleaning";Save();EditorApplication.isPlaying=false;}static void Save(){if(report!=null){var j=JsonUtility.ToJson(report,true);SessionState.SetString(Prefix+"report",j);Directory.CreateDirectory("Logs/DrivingPorsche");File.WriteAllText("Logs/DrivingPorsche/idle-play-validation.json",j);}}
+}
+#endif

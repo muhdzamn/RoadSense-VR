@@ -46,6 +46,11 @@ namespace RoadSense.CityDesign.Editor
                     case "reopen-latest": UnityEditor.SceneManagement.EditorSceneManager.OpenScene("Assets/_RoadSense/Scenes/latestscene.unity"); break;
                     case "play-porsche": PorschePlayCheck.Run(); break;
                     case "play-scenario": ScenarioSelectionPlayCheck.Run(); break;
+                    case "build-pedestrian-crossing": PedestrianCrossingScenarioBuilder.Build(); break;
+                    case "validate-pedestrian-crossing": PedestrianCrossingScenarioBuilder.Validate(); break;
+                    case "capture-pedestrian-crossing": PedestrianCrossingScenarioBuilder.Capture(); break;
+                    case "apply-parking-lot-materials": ParkingLotMaterialSetup.Apply(); break;
+
                     case "clear-scenario-pending": UnityEditor.SessionState.SetBool("ScenarioSelectionPlayCheck.pending", false); break;
                     case "review-porsche": PorscheSetup.Review(); break;
                     case "fix-porsche-winding": PorscheSetup.FixWinding(); break;

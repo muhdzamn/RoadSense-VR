@@ -12,7 +12,7 @@ using UnityEngine.InputSystem.UI;
 /// </summary>
 public sealed class ScenarioSelectionSystem : MonoBehaviour
 {
-    public enum ScenarioState { ScenarioSelection, FreePlay, Settings }
+    public enum ScenarioState { ScenarioSelection, FreePlay, ReverseParking, EmergencyBraking, PedestrianCrossing, Settings }
     public ScenarioState State { get; private set; } = ScenarioState.ScenarioSelection;
 
     static readonly Color Navy = new Color32(17, 28, 49, 255);
@@ -30,11 +30,15 @@ public sealed class ScenarioSelectionSystem : MonoBehaviour
     BeginnerPorsche vehicle;
     float timeScaleBeforeMenu = 1f;
     bool initialized;
+    ScenarioState stateBeforeSettings = ScenarioState.FreePlay;
+    bool vehicleEnabledBeforeSettings;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
     static void Bootstrap()
     {
-        if (!string.Equals(SceneManager.GetActiveScene().name, "latestscene", System.StringComparison.OrdinalIgnoreCase)) return;
+        var sceneName = SceneManager.GetActiveScene().name;
+        if (!string.Equals(sceneName, "latestscene", System.StringComparison.OrdinalIgnoreCase) &&
+            !string.Equals(sceneName, "driving", System.StringComparison.OrdinalIgnoreCase)) return;
         if (FindFirstObjectByType<ScenarioSelectionSystem>(FindObjectsInactive.Include) != null) return;
         new GameObject("Scenario Selection System").AddComponent<ScenarioSelectionSystem>();
     }
@@ -65,7 +69,7 @@ public sealed class ScenarioSelectionSystem : MonoBehaviour
         scaler.matchWidthOrHeight = .5f;
 
         selectionPanel = CreateFullscreenPanel("Scenario Selection Menu", new Color(0.035f, .055f, .09f, .90f));
-        var card = CreateCard(selectionPanel.transform, "Scenario Card", new Vector2(620, 700));
+        var card = CreateCard(selectionPanel.transform, "Scenario Card", new Vector2(620, 800));
         var content = card.transform;
         var menuLayout = content.gameObject.AddComponent<VerticalLayoutGroup>();
         menuLayout.spacing = 14;
@@ -86,15 +90,18 @@ public sealed class ScenarioSelectionSystem : MonoBehaviour
         subtitleLayout.preferredWidth = 520;
         subtitleLayout.preferredHeight = 42;
 
-        var pedestrian = CreateScenarioButton(content, "Pedestrian Crossing", false);
-        AddButtonLayout(pedestrian);
-        var emergency = CreateScenarioButton(content, "Emergency Braking", false);
+        var reverse = CreateScenarioButton(content, "Reverse Parking", true);
+        AddButtonLayout(reverse); reverse.onClick.AddListener(StartReverseParking);
+        var emergency = CreateScenarioButton(content, "Emergency Braking", true);
         AddButtonLayout(emergency);
+        emergency.onClick.AddListener(StartEmergencyBraking);
+        var pedestrian = CreateScenarioButton(content, "Pedestrian Crossing", true);
+        AddButtonLayout(pedestrian); pedestrian.onClick.AddListener(StartPedestrianCrossing);
         var freePlayButton = CreateScenarioButton(content, "Free Play", true);
         AddButtonLayout(freePlayButton);
         freePlayButton.onClick.AddListener(StartFreePlay);
 
-        var hint = CreateText(content, "More scenarios will be available soon", 17, Muted, TextAnchor.MiddleCenter, Vector2.zero, new Vector2(520, 35), FontStyle.Normal);
+        var hint = CreateText(content, "Select a driving test or free drive", 17, Muted, TextAnchor.MiddleCenter, Vector2.zero, new Vector2(520, 35), FontStyle.Normal);
         var hintLayout = hint.gameObject.AddComponent<LayoutElement>();
         hintLayout.preferredWidth = 520;
         hintLayout.preferredHeight = 35;
@@ -112,11 +119,11 @@ public sealed class ScenarioSelectionSystem : MonoBehaviour
         var settingsCard = CreateCard(settingsPanel.transform, "Settings Card", new Vector2(570, 440));
         var settingsContent = settingsCard.transform;
         CreateText(settingsContent, "SETTINGS", 36, White, TextAnchor.MiddleCenter, new Vector2(0, -82), new Vector2(500, 64), FontStyle.Bold);
-        CreateText(settingsContent, "Your current Free Play session is paused", 18, Muted, TextAnchor.MiddleCenter, new Vector2(0, -136), new Vector2(500, 36), FontStyle.Normal);
+        CreateText(settingsContent, "Current driving session paused", 18, Muted, TextAnchor.MiddleCenter, new Vector2(0, -136), new Vector2(500, 36), FontStyle.Normal);
         var resume = CreateButton(settingsContent, "Resume", Blue, BlueHover, new Vector2(430, 64));
         resume.GetComponent<RectTransform>().anchoredPosition = new Vector2(0, 4);
         resume.onClick.AddListener(ResumeFreePlay);
-        var exit = CreateButton(settingsContent, "Exit Free Play / Change Scenario", NavyLight, BlueHover, new Vector2(430, 64));
+        var exit = CreateButton(settingsContent, "Change Scenario", NavyLight, BlueHover, new Vector2(430, 64));
         exit.GetComponent<RectTransform>().anchoredPosition = new Vector2(0, 88);
         exit.onClick.AddListener(ExitToScenarioSelection);
         settingsPanel.SetActive(false);
@@ -226,12 +233,26 @@ public sealed class ScenarioSelectionSystem : MonoBehaviour
 
     void EnterScenarioSelection()
     {
+        var emergencyScenario = FindFirstObjectByType<RoadSense.Scenarios.EmergencyBrakingScenario>(FindObjectsInactive.Include);
+        if (emergencyScenario != null) emergencyScenario.DisarmScenario();
+        var pedestrianScenario = FindFirstObjectByType<RoadSense.Scenarios.PedestrianCrossingScenario>(FindObjectsInactive.Include);
+        if (pedestrianScenario != null) pedestrianScenario.DisarmScenario();
+        var reverse = FindFirstObjectByType<RoadSense.Scenarios.ReverseParkingScenario>(FindObjectsInactive.Include); if(reverse)reverse.DisarmScenario();
+        var referenceCrossing=FindAnyObjectByType<RoadSense.Scenarios.ReferencePedestrianCrossingScenario>(FindObjectsInactive.Include);if(referenceCrossing)referenceCrossing.DisarmScenario();
         State = ScenarioState.ScenarioSelection;
         Time.timeScale = 0f;
         if (vehicle != null) vehicle.enabled = false;
         if (selectionPanel != null) selectionPanel.SetActive(true);
         if (settingsPanel != null) settingsPanel.SetActive(false);
         if (settingsButton != null) settingsButton.gameObject.SetActive(false);
+    }
+
+    void StartReverseParking()
+    {
+        var scenario=FindFirstObjectByType<RoadSense.Scenarios.ReverseParkingScenario>(FindObjectsInactive.Include);if(!scenario)return;
+        State=ScenarioState.ReverseParking;Time.timeScale=1f;
+        if(vehicle){vehicle.enabled=true;if(vehicle.followCamera)vehicle.followCamera.enabled=true;vehicle.ResetCameraToFirstPerson();}
+        scenario.gameObject.SetActive(true);scenario.StartScenario();selectionPanel.SetActive(false);settingsPanel.SetActive(false);settingsButton.gameObject.SetActive(true);EventSystem.current?.SetSelectedGameObject(null);
     }
 
     void StartFreePlay()
@@ -242,6 +263,7 @@ public sealed class ScenarioSelectionSystem : MonoBehaviour
         {
             vehicle.enabled = true;
             if (vehicle.followCamera != null) vehicle.followCamera.enabled = true;
+            vehicle.ResetCameraToFirstPerson();
         }
         selectionPanel.SetActive(false);
         settingsPanel.SetActive(false);
@@ -249,9 +271,32 @@ public sealed class ScenarioSelectionSystem : MonoBehaviour
         EventSystem.current?.SetSelectedGameObject(null);
     }
 
+    void StartEmergencyBraking()
+    {
+        var scenario=FindAnyObjectByType<RoadSense.Scenarios.EmergencyBrakingScenario>(FindObjectsInactive.Include);if(!scenario)return;
+        var reverse=FindAnyObjectByType<RoadSense.Scenarios.ReverseParkingScenario>(FindObjectsInactive.Include);if(reverse)reverse.DisarmScenario();
+        State=ScenarioState.EmergencyBraking;Time.timeScale=1f;
+        scenario.gameObject.SetActive(true);scenario.StartScenario();
+        if(vehicle){vehicle.enabled=true;if(vehicle.followCamera)vehicle.followCamera.enabled=true;vehicle.ResetCameraToFirstPerson();}
+        selectionPanel.SetActive(false);settingsPanel.SetActive(false);settingsButton.gameObject.SetActive(true);EventSystem.current?.SetSelectedGameObject(null);
+    }
+
+    void StartPedestrianCrossing()
+    {
+        var scenario=FindAnyObjectByType<RoadSense.Scenarios.ReferencePedestrianCrossingScenario>(FindObjectsInactive.Include);if(!scenario)return;
+        var reverse=FindAnyObjectByType<RoadSense.Scenarios.ReverseParkingScenario>(FindObjectsInactive.Include);if(reverse)reverse.DisarmScenario();
+        var emergency=FindAnyObjectByType<RoadSense.Scenarios.EmergencyBrakingScenario>(FindObjectsInactive.Include);if(emergency)emergency.DisarmScenario();
+        State=ScenarioState.PedestrianCrossing;Time.timeScale=1f;scenario.ArmScenario();
+        if(vehicle){vehicle.enabled=true;if(vehicle.followCamera)vehicle.followCamera.enabled=true;vehicle.ResetCameraToFirstPerson();}
+        selectionPanel.SetActive(false);settingsPanel.SetActive(false);settingsButton.gameObject.SetActive(true);EventSystem.current?.SetSelectedGameObject(null);
+    }
+
     void OpenSettings()
     {
-        if (State != ScenarioState.FreePlay) return;
+        if (State != ScenarioState.FreePlay && State != ScenarioState.ReverseParking && State != ScenarioState.EmergencyBraking && State != ScenarioState.PedestrianCrossing) return;
+        stateBeforeSettings = State;
+        vehicleEnabledBeforeSettings = vehicle != null && vehicle.enabled;
+        if (vehicle != null) vehicle.enabled = false;
         State = ScenarioState.Settings;
         Time.timeScale = 0f;
         settingsPanel.SetActive(true);
@@ -261,18 +306,25 @@ public sealed class ScenarioSelectionSystem : MonoBehaviour
     void ResumeFreePlay()
     {
         if (State != ScenarioState.Settings) return;
-        State = ScenarioState.FreePlay;
+        State = stateBeforeSettings;
         Time.timeScale = 1f;
+        if (vehicle != null) vehicle.enabled = vehicleEnabledBeforeSettings;
         settingsPanel.SetActive(false);
         settingsButton.gameObject.SetActive(true);
         EventSystem.current?.SetSelectedGameObject(null);
     }
 
-    void ExitToScenarioSelection() => EnterScenarioSelection();
+    void ExitToScenarioSelection()
+    {
+        Time.timeScale = 1f;
+        if (vehicle != null) vehicle.enabled = false;
+        EnterScenarioSelection();
+    }
+    public void ReturnToScenarioSelection() => EnterScenarioSelection();
 
     void Update()
     {
-        if (!initialized || State != ScenarioState.FreePlay) return;
+        if (!initialized || (State != ScenarioState.FreePlay && State != ScenarioState.ReverseParking && State != ScenarioState.EmergencyBraking && State != ScenarioState.PedestrianCrossing)) return;
         var keyboard = UnityEngine.InputSystem.Keyboard.current;
         if (keyboard != null && keyboard.escapeKey.wasPressedThisFrame) OpenSettings();
     }

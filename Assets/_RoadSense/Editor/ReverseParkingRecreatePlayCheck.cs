@@ -1,0 +1,31 @@
+#if UNITY_EDITOR
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using RoadSense.Scenarios;
+using RoadSense.Sim;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
+
+[InitializeOnLoad]
+public static class ReverseParkingRecreatePlayCheck
+{
+    const string ScenePath="Assets/_RoadSense/Scenes/driving.unity",Output="Logs/ReverseParking/recreated-play-validation.json",Prefix="ReverseParkingRecreatePlayCheck.";
+    [Serializable] sealed class Report
+    {
+        public string status="pending",startedUtc,finishedUtc;public bool passed,menuVerified,spawnVerified,controllerVerified,timerVerified,lineFailVerified,obstacleFailVerified,resetVerified,passVerified,resultUiVerified,changeScenarioVerified,cleanupVerified;public int groundedWheels;public float elapsedSeconds;public Vector3 spawnPosition,spawnRotation,spawnScale;public List<string> failures=new(),runtimeErrors=new();
+    }
+    static Report r;static ReverseParkingScenario sc;static BeginnerPorsche car;static ScenarioSelectionSystem menu;static int phase;static float since;static double deadline;static bool writing;static bool Pending=>SessionState.GetBool(Prefix+"pending",false);
+    static ReverseParkingRecreatePlayCheck(){EditorApplication.playModeStateChanged+=Mode;EditorApplication.update+=Tick;Application.logMessageReceived+=Log;if(Pending){try{r=JsonUtility.FromJson<Report>(SessionState.GetString(Prefix+"report",""));}catch{}r??=new Report();deadline=EditorApplication.timeSinceStartup+70;}}
+    public static void Run(){if(EditorApplication.isPlayingOrWillChangePlaymode||Pending)throw new Exception("idle only");EditorSceneManager.OpenScene(ScenePath,OpenSceneMode.Single);r=new Report{startedUtc=DateTime.UtcNow.ToString("o")};Directory.CreateDirectory("Logs/ReverseParking");SessionState.SetBool(Prefix+"pending",true);deadline=EditorApplication.timeSinceStartup+70;Save();EditorApplication.isPlaying=true;}
+    static void Mode(PlayModeStateChange m){if(!Pending)return;if(m==PlayModeStateChange.EnteredPlayMode){phase=0;since=Time.time;r.status="running";Save();}else if(m==PlayModeStateChange.ExitingPlayMode){r.status="cleaning";Save();}else if(m==PlayModeStateChange.EnteredEditMode)Clean();}
+    static Button B(string n)=>Resources.FindObjectsOfTypeAll<Button>().FirstOrDefault(b=>b&&b.gameObject.name==n);
+    static void Tick(){if(!Pending||r==null)return;if(EditorApplication.timeSinceStartup>deadline){Fail("watchdog");Finish();return;}if(!EditorApplication.isPlaying||r.status!="running")return;try{float e=Time.time-since;if(phase==0){menu=UnityEngine.Object.FindAnyObjectByType<ScenarioSelectionSystem>(FindObjectsInactive.Include);sc=UnityEngine.Object.FindAnyObjectByType<ReverseParkingScenario>(FindObjectsInactive.Include);car=sc?sc.player:null;var rev=B("Reverse Parking Button");var em=B("Emergency Braking Button");if(!menu||!sc||!car||!rev||!em)return;r.menuVerified=rev.interactable&&!em.interactable;Need(r.menuVerified,"menu");rev.onClick.Invoke();phase=1;since=Time.time;}else if(phase==1){if(e<1.5f)return;r.spawnPosition=car.transform.position;r.spawnRotation=car.transform.eulerAngles;r.spawnScale=car.transform.localScale;r.spawnVerified=Vector3.Distance(car.transform.position,sc.spawnPoint.position)<.5f&&Quaternion.Angle(car.transform.rotation,sc.spawnPoint.rotation)<2f&&Vector3.Distance(car.transform.localScale,new Vector3(.1216687f,.0828255f,.09739415f))<.001f;r.controllerVerified=car.enabled&&!car.Body.isKinematic;r.timerVerified=GameObject.Find("Timer")?.activeInHierarchy==true;r.groundedWheels=car.wheels.Count(w=>w&&w.isGrounded);Need(r.spawnVerified,"spawn");Need(r.controllerVerified,"controller");Need(r.timerVerified,"timer");sc.TestLineFail();r.lineFailVerified=sc.CurrentPhase==ReverseParkingScenario.Phase.Result&&sc.ParkingLineCollision&&!sc.Passed&&!car.enabled;Need(r.lineFailVerified,"line fail");sc.ResetScenario();r.resetVerified=sc.CurrentPhase==ReverseParkingScenario.Phase.Running&&!sc.ParkingLineCollision&&!sc.ObstacleCollision&&car.enabled&&sc.ElapsedSeconds==0;Need(r.resetVerified,"reset");sc.TestObstacleFail();r.obstacleFailVerified=sc.ObstacleCollision&&!sc.Passed;Need(r.obstacleFailVerified,"obstacle fail");sc.ResetScenario();sc.TestPass();r.passVerified=sc.Passed&&sc.ParkingPositionCorrect;r.resultUiVerified=GameObject.Find("Reverse Parking Result Canvas")?.activeInHierarchy==true;r.elapsedSeconds=sc.ElapsedSeconds;Need(r.passVerified,"pass");Need(r.resultUiVerified,"result UI");sc.ChangeScenario();phase=2;since=Time.realtimeSinceStartup;}else if(phase==2){if(Time.realtimeSinceStartup-since<.25f)return;r.changeScenarioVerified=menu.State==ScenarioSelectionSystem.ScenarioState.ScenarioSelection&&Time.timeScale==0;Need(r.changeScenarioVerified,"change scenario");Finish();}Save();}catch(Exception x){Fail(x.ToString());Finish();}}
+    static void Need(bool c,string m){if(!c)Fail(m);}static void Fail(string m){if(!r.failures.Contains(m))r.failures.Add(m);}static void Finish(){if(EditorApplication.isPlayingOrWillChangePlaymode){r.status="cleaning";Save();EditorApplication.isPlaying=false;}}static void Clean(){if(!Pending||EditorApplication.isPlayingOrWillChangePlaymode)return;var s=SceneManager.GetActiveScene();r.cleanupVerified=s.path==ScenePath&&SceneManager.sceneCount==1&&!s.isDirty;Need(r.cleanupVerified,"cleanup");r.passed=r.failures.Count==0&&r.runtimeErrors.Count==0&&r.menuVerified&&r.spawnVerified&&r.controllerVerified&&r.timerVerified&&r.lineFailVerified&&r.obstacleFailVerified&&r.resetVerified&&r.passVerified&&r.resultUiVerified&&r.changeScenarioVerified&&r.cleanupVerified;r.status=r.passed?"passed":"failed";r.finishedUtc=DateTime.UtcNow.ToString("o");SessionState.SetBool(Prefix+"pending",false);Save();}
+    static void Log(string m,string st,LogType t){if(!Pending||r==null||writing||(t!=LogType.Error&&t!=LogType.Exception&&t!=LogType.Assert))return;var v=t+": "+m+"\n"+st;if(!r.runtimeErrors.Contains(v))r.runtimeErrors.Add(v);}static void Save(){if(r==null)return;writing=true;try{var j=JsonUtility.ToJson(r,true);SessionState.SetString(Prefix+"report",j);File.WriteAllText(Output,j);}finally{writing=false;}}
+}
+#endif
