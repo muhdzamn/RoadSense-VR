@@ -92,9 +92,16 @@ public sealed class ScenarioSelectionSystem : MonoBehaviour
 
         var reverse = CreateScenarioButton(content, "Reverse Parking", true);
         AddButtonLayout(reverse); reverse.onClick.AddListener(StartReverseParking);
+        
         var emergency = CreateScenarioButton(content, "Emergency Braking", true);
         AddButtonLayout(emergency);
-        emergency.onClick.AddListener(StartEmergencyBraking);
+
+        emergency.onClick.AddListener(() =>
+        {
+            Debug.Log("EMERGENCY BUTTON CLICK RECEIVED!");
+            StartEmergencyBraking();
+        });
+
         var pedestrian = CreateScenarioButton(content, "Pedestrian Crossing", true);
         AddButtonLayout(pedestrian); pedestrian.onClick.AddListener(StartPedestrianCrossing);
         var freePlayButton = CreateScenarioButton(content, "Free Play", true);
@@ -272,14 +279,49 @@ public sealed class ScenarioSelectionSystem : MonoBehaviour
     }
 
     void StartEmergencyBraking()
+{
+    Debug.Log("Emergency Braking button clicked!");
+
+    var scenario = FindAnyObjectByType<
+        RoadSense.Scenarios.EmergencyBrakingScenario>(
+        FindObjectsInactive.Include);
+
+    if (scenario == null)
     {
-        var scenario=FindAnyObjectByType<RoadSense.Scenarios.EmergencyBrakingScenario>(FindObjectsInactive.Include);if(!scenario)return;
-        var reverse=FindAnyObjectByType<RoadSense.Scenarios.ReverseParkingScenario>(FindObjectsInactive.Include);if(reverse)reverse.DisarmScenario();
-        State=ScenarioState.EmergencyBraking;Time.timeScale=1f;
-        scenario.gameObject.SetActive(true);scenario.StartScenario();
-        if(vehicle){vehicle.enabled=true;if(vehicle.followCamera)vehicle.followCamera.enabled=true;vehicle.ResetCameraToFirstPerson();}
-        selectionPanel.SetActive(false);settingsPanel.SetActive(false);settingsButton.gameObject.SetActive(true);EventSystem.current?.SetSelectedGameObject(null);
+        Debug.LogError("EmergencyBrakingScenario NOT FOUND!");
+        return;
     }
+
+    Debug.Log("Emergency Braking scenario FOUND!");
+
+    var reverse = FindAnyObjectByType<
+        RoadSense.Scenarios.ReverseParkingScenario>(
+        FindObjectsInactive.Include);
+
+    if (reverse) reverse.DisarmScenario();
+
+    State = ScenarioState.EmergencyBraking;
+    Time.timeScale = 1f;
+
+    scenario.gameObject.SetActive(true);
+    scenario.StartScenario();
+
+    if (vehicle)
+    {
+        vehicle.enabled = true;
+        if (vehicle.followCamera)
+            vehicle.followCamera.enabled = true;
+
+        vehicle.ResetCameraToFirstPerson();
+    }
+
+    selectionPanel.SetActive(false);
+    settingsPanel.SetActive(false);
+    settingsButton.gameObject.SetActive(true);
+
+    EventSystem.current?.SetSelectedGameObject(null);
+}
+
 
     void StartPedestrianCrossing()
     {
@@ -322,12 +364,31 @@ public sealed class ScenarioSelectionSystem : MonoBehaviour
     }
     public void ReturnToScenarioSelection() => EnterScenarioSelection();
 
-    void Update()
+   
+void Update()
+{
+    // Temporary mouse input diagnostic
+    if (UnityEngine.InputSystem.Mouse.current != null &&
+        UnityEngine.InputSystem.Mouse.current.leftButton.wasPressedThisFrame)
     {
-        if (!initialized || (State != ScenarioState.FreePlay && State != ScenarioState.ReverseParking && State != ScenarioState.EmergencyBraking && State != ScenarioState.PedestrianCrossing)) return;
-        var keyboard = UnityEngine.InputSystem.Keyboard.current;
-        if (keyboard != null && keyboard.escapeKey.wasPressedThisFrame) OpenSettings();
+        Debug.Log("MOUSE INPUT RECEIVED BY GAME!");
     }
+
+    if (!initialized ||
+        (State != ScenarioState.FreePlay &&
+         State != ScenarioState.ReverseParking &&
+         State != ScenarioState.EmergencyBraking &&
+         State != ScenarioState.PedestrianCrossing))
+        return;
+
+    var keyboard = UnityEngine.InputSystem.Keyboard.current;
+
+    if (keyboard != null && keyboard.escapeKey.wasPressedThisFrame)
+    {
+        OpenSettings();
+    }
+}
+
 
     void OnDestroy()
     {
