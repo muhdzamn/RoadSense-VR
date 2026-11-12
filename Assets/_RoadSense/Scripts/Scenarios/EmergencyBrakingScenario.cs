@@ -1,8 +1,5 @@
 using System;
-<<<<<<< HEAD
-=======
 using System.Linq;
->>>>>>> parent of 2b12e44 (Revert "Updates")
 using RoadSense.Sim;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -13,10 +10,7 @@ namespace RoadSense.Scenarios
     public sealed class EmergencyBrakingScenario : MonoBehaviour
     {
         public enum Phase { Waiting, Following, EmergencyBraking, Result }
-<<<<<<< HEAD
-=======
 
->>>>>>> parent of 2b12e44 (Revert "Updates")
         [Header("Scene References")]
         public BeginnerPorsche player;
         public Rigidbody leadBody;
@@ -27,18 +21,13 @@ namespace RoadSense.Scenarios
         public GameObject[] brakeLights = Array.Empty<GameObject>();
         public Canvas resultCanvas;
         public Text resultText;
-<<<<<<< HEAD
-=======
 
->>>>>>> parent of 2b12e44 (Revert "Updates")
         [Header("Scenario Tuning")]
         public float targetSpeedKmh = 40f, leadBrakeDelay = 3f, leadEmergencyDeceleration = 11f;
         public float playerStopSpeedKmh = 1f, stoppedHoldSeconds = .6f, safeFollowingDistance = 7f;
         public Vector2 brakingZoneSize = new Vector2(2f, 6f);
         public float zoneBoundaryTolerance = .12f, evaluationDeadlineSeconds = 12f;
         public Key resetKey = Key.T;
-<<<<<<< HEAD
-=======
 
         // ---- NEW: unpredictable events ----
         [Header("Randomisation (unpredictable events)")]
@@ -88,7 +77,6 @@ namespace RoadSense.Scenarios
         public bool alertSound = true;
         public float alertBeepInterval = .4f;
 
->>>>>>> parent of 2b12e44 (Revert "Updates")
         public Phase CurrentPhase { get; private set; } = Phase.Waiting;
         public float ReactionTime { get; private set; }
         public float InitialSpeedKmh { get; private set; }
@@ -106,14 +94,6 @@ namespace RoadSense.Scenarios
         public bool IsArmed { get; private set; }
         public float LeadSpeedKmh { get; private set; }
         public float FollowElapsed => stableFollowStarted < 0f || CurrentPhase != Phase.Following ? 0f : Mathf.Max(0f, Time.time - stableFollowStarted);
-<<<<<<< HEAD
-        Vector3 leadInitialPosition, playerInitialPosition, playerBrakeEventPosition;
-        Quaternion leadInitialRotation, playerInitialRotation;
-        float stableFollowStarted, brakeStarted, stoppedSince, leadCommandedSpeed, scenarioStartedAt = -1f;
-        bool initialized, playerWasKinematic, resetHeld;
-
-        void Awake() { Initialize(); if (initialized) DisarmScenario(); }
-=======
 
         Vector3 leadInitialPosition, playerInitialPosition, playerBrakeEventPosition, zoneInitialPosition;
         Quaternion leadInitialRotation, playerInitialRotation;
@@ -140,19 +120,11 @@ namespace RoadSense.Scenarios
 
         void Awake() { Initialize(); if (initialized) DisarmScenario(); }
 
->>>>>>> parent of 2b12e44 (Revert "Updates")
         void Initialize()
         {
             if (initialized) return;
             if (!player) player = FindAnyObjectByType<BeginnerPorsche>(FindObjectsInactive.Include);
             if (!player || !leadBody || !playerStart || !leadStart || !emergencyBrakeTrigger || !collisionDetector || !brakingZone)
-<<<<<<< HEAD
-            { Debug.LogError("Emergency braking scenario references are incomplete.", this); enabled = false; return; }
-            leadInitialPosition = leadStart.position; leadInitialRotation = leadStart.rotation;
-            playerInitialPosition = playerStart.position; playerInitialRotation = playerStart.rotation;
-            playerWasKinematic = player.Body.isKinematic; EnsureResultUI(); initialized = true;
-        }
-=======
             {
                 Debug.LogError("Emergency braking scenario references are incomplete.", this);
                 enabled = false;
@@ -175,7 +147,6 @@ namespace RoadSense.Scenarios
             initialized = true;
         }
 
->>>>>>> parent of 2b12e44 (Revert "Updates")
         void Update()
         {
             if (!initialized) return;
@@ -183,20 +154,6 @@ namespace RoadSense.Scenarios
             bool pressed = keyboard != null && keyboard[resetKey].wasPressedThisFrame;
             if (pressed && !resetHeld && CurrentPhase != Phase.Waiting) StartScenario();
             resetHeld = pressed;
-<<<<<<< HEAD
-            if (CurrentPhase == Phase.Following)
-            {
-                FollowingDistance = Vector3.Dot(leadBody.position - player.Body.position, leadStart.forward);
-                if (stableFollowStarted < 0f && player.SpeedKmh >= 5f) stableFollowStarted = Time.time;
-                if (stableFollowStarted >= 0f && Time.time - stableFollowStarted >= leadBrakeDelay) emergencyBrakeTrigger.RequestEmergencyBraking();
-            }
-            if (CurrentPhase != Phase.EmergencyBraking) return;
-            FollowingDistance = Vector3.Dot(leadBody.position - player.Body.position, leadStart.forward);
-            if (!PlayerReacted && player.BrakeInputActive)
-            { PlayerReacted = true; ReactionTime = Mathf.Max(0f, Time.time - brakeStarted); BrakingResponseSpeedKmh = player.SpeedKmh; }
-            StoppingDistance = HorizontalDistance(playerBrakeEventPosition, player.Body.position);
-            EvaluateTargetZone();
-=======
 
             if (CurrentPhase == Phase.Following)
             {
@@ -252,7 +209,6 @@ namespace RoadSense.Scenarios
             StoppingDistance = HorizontalDistance(playerBrakeEventPosition, player.Body.position);
             EvaluateTargetZone();
             UpdateEmergencyAlert();
->>>>>>> parent of 2b12e44 (Revert "Updates")
             if (Time.time - brakeStarted >= evaluationDeadlineSeconds) { FinishScenario(false, "NoStop"); return; }
             if (player.SpeedKmh <= playerStopSpeedKmh)
             {
@@ -262,37 +218,16 @@ namespace RoadSense.Scenarios
             }
             else stoppedSince = -1f;
         }
-<<<<<<< HEAD
-        void FixedUpdate()
-        {
-            if (!initialized || !leadBody || (CurrentPhase != Phase.Following && CurrentPhase != Phase.EmergencyBraking)) return;
-            Vector3 forward = leadStart.forward;
-=======
 
         void FixedUpdate()
         {
             if (!initialized || !leadBody || (CurrentPhase != Phase.Following && CurrentPhase != Phase.EmergencyBraking)) return;
             UpdateLeadHeading();
             Vector3 forward = leadHeading;
->>>>>>> parent of 2b12e44 (Revert "Updates")
             if (CurrentPhase == Phase.Following)
             {
                 float playerKmh = Mathf.Max(0f, player.ForwardSpeed * 3.6f);
                 float gap = Vector3.Dot(leadBody.position - player.Body.position, forward);
-<<<<<<< HEAD
-                float desiredKmh;
-                if (playerKmh < 3f && gap > 21f) desiredKmh = 0f;
-                else if (gap > 21f) desiredKmh = Mathf.Min(targetSpeedKmh, playerKmh);
-                else if (gap < 17f) desiredKmh = Mathf.Min(60f, Mathf.Max(targetSpeedKmh, playerKmh + 2f));
-                else desiredKmh = Mathf.Min(60f, playerKmh);
-                leadCommandedSpeed = Mathf.MoveTowards(leadCommandedSpeed, Mathf.Max(0f, desiredKmh) / 3.6f, 8f * Time.fixedDeltaTime);
-            }
-            else leadCommandedSpeed = Mathf.MoveTowards(leadCommandedSpeed, 0f, leadEmergencyDeceleration * Time.fixedDeltaTime);
-            leadBody.MovePosition(leadBody.position + forward * leadCommandedSpeed * Time.fixedDeltaTime);
-            LeadSpeedKmh = leadCommandedSpeed * 3.6f;
-            CheckVehicleOverlap();
-        }
-=======
                 // keep a steady gap: match the driver's speed, drift slower if too far ahead, faster if too close
                 float desiredKmh;
                 if (playerKmh < 3f && gap >= desiredFollowGap - 2f) desiredKmh = 0f;      // driver not moving yet: lead waits
@@ -360,7 +295,6 @@ namespace RoadSense.Scenarios
             return pos + heading * distance;
         }
 
->>>>>>> parent of 2b12e44 (Revert "Updates")
         void EvaluateTargetZone()
         {
             TargetPositionCorrect = PlayerInTargetZone = false; InsideTargetCornerCount = 0;
@@ -378,14 +312,6 @@ namespace RoadSense.Scenarios
             }
             TargetPositionCorrect = centerInside && InsideTargetCornerCount >= 3;
         }
-<<<<<<< HEAD
-        void CheckVehicleOverlap()
-        {
-            Vector3 offset = leadStart.InverseTransformVector(player.Body.position - leadBody.position);
-            if (Mathf.Abs(offset.x) <= 1.78f && Mathf.Abs(offset.y) <= 1.5f && Mathf.Abs(offset.z) <= 4.45f)
-                RegisterPlayerCollision(player.Body);
-        }
-=======
 
         void CheckVehicleOverlap()
         {
@@ -394,18 +320,11 @@ namespace RoadSense.Scenarios
                 RegisterPlayerCollision(player.Body);
         }
 
->>>>>>> parent of 2b12e44 (Revert "Updates")
         public void StartScenario()
         {
             Initialize(); if (!initialized) return;
             emergencyBrakeTrigger.gameObject.SetActive(true);
             leadBody.gameObject.SetActive(true); ResetStateAndVehicles(); IsArmed = true;
-<<<<<<< HEAD
-            CurrentPhase = Phase.Following; stableFollowStarted = -1f; scenarioStartedAt = Time.time;
-            leadCommandedSpeed = targetSpeedKmh / 3.6f; LeadSpeedKmh = targetSpeedKmh;
-        }
-        public void ResetScenario() => StartScenario();
-=======
             ApplyRandomization();
             CurrentPhase = Phase.Following; stableFollowStarted = -1f; scenarioStartedAt = Time.time;
             leadCommandedSpeed = 0f; LeadSpeedKmh = 0f;          // lead waits until the driver is moving
@@ -479,28 +398,20 @@ namespace RoadSense.Scenarios
 
         public void ResetScenario() => StartScenario();
 
->>>>>>> parent of 2b12e44 (Revert "Updates")
         public void ArmScenario()
         {
             Initialize(); if (!initialized) return;
             emergencyBrakeTrigger.gameObject.SetActive(true);
             leadBody.gameObject.SetActive(true); ResetStateAndVehicles(); CurrentPhase = Phase.Waiting; IsArmed = true;
         }
-<<<<<<< HEAD
-        public void ActivateScenario() { if (CurrentPhase == Phase.Waiting && IsArmed) StartScenario(); }
-=======
 
         public void ActivateScenario() { if (CurrentPhase == Phase.Waiting && IsArmed) StartScenario(); }
 
->>>>>>> parent of 2b12e44 (Revert "Updates")
         public void DisarmScenario()
         {
             if (!initialized) return;
             IsArmed = false; CurrentPhase = Phase.Waiting; StopLead(); SetBrakeLights(false);
-<<<<<<< HEAD
-=======
             falseAlarmActive = false; HideHint(); HideAlert();
->>>>>>> parent of 2b12e44 (Revert "Updates")
             if (resultCanvas) resultCanvas.gameObject.SetActive(false); leadBody.gameObject.SetActive(false);
             if (player && player.Body)
             {
@@ -510,14 +421,6 @@ namespace RoadSense.Scenarios
             }
             emergencyBrakeTrigger.gameObject.SetActive(false);
         }
-<<<<<<< HEAD
-        public void BeginEmergencyBraking()
-        {
-            if (CurrentPhase != Phase.Following) return;
-            CurrentPhase = Phase.EmergencyBraking; brakeStarted = Time.time; stoppedSince = -1f;
-            InitialSpeedKmh = player.SpeedKmh; playerBrakeEventPosition = player.Body.position; StoppingDistance = 0f; SetBrakeLights(true);
-        }
-=======
 
         public void BeginEmergencyBraking()
         {
@@ -553,25 +456,18 @@ namespace RoadSense.Scenarios
             foreach (var r in zoneRenderers) if (r) r.enabled = visible;
         }
 
->>>>>>> parent of 2b12e44 (Revert "Updates")
         public void RegisterPlayerCollision(Rigidbody otherBody)
         {
             if (!otherBody || otherBody != player.Body) return;
             if (CurrentPhase != Phase.Following && CurrentPhase != Phase.EmergencyBraking) return;
             Collision = true; StoppingDistance = HorizontalDistance(playerBrakeEventPosition, player.Body.position); FinishScenario(false);
         }
-<<<<<<< HEAD
-=======
 
->>>>>>> parent of 2b12e44 (Revert "Updates")
         public void RegisterCollision(GameObject other)
         {
             if (other) RegisterPlayerCollision(other.GetComponentInParent<Rigidbody>());
         }
-<<<<<<< HEAD
-=======
 
->>>>>>> parent of 2b12e44 (Revert "Updates")
         void FinishScenario(bool pass, string failure = "")
         {
             if (CurrentPhase == Phase.Result) return;
@@ -582,30 +478,20 @@ namespace RoadSense.Scenarios
             else if (!PlayerReacted) FailureReason = "NoReaction";
             else if (!TargetPositionCorrect) FailureReason = "OutsideTarget";
             else FailureReason = "UnsafeDistance";
-<<<<<<< HEAD
-            CurrentPhase = Phase.Result; IsArmed = false;
-=======
             CurrentPhase = Phase.Result; IsArmed = false; HideHint(); HideAlert();
->>>>>>> parent of 2b12e44 (Revert "Updates")
             StoppingDistance = HorizontalDistance(playerBrakeEventPosition, player.Body.position);
             StopLead(); player.Body.linearVelocity = Vector3.zero; player.Body.angularVelocity = Vector3.zero; player.Body.isKinematic = true; player.enabled = false; ShowResult();
             TrainingResultReporter.ReportCompleted("Emergency Braking", Passed ? "PASS" : "FAIL", scenarioStartedAt >= 0f ? Mathf.Max(0f, Time.time - scenarioStartedAt) : -1f);
         }
-<<<<<<< HEAD
-=======
 
->>>>>>> parent of 2b12e44 (Revert "Updates")
         void ResetStateAndVehicles()
         {
             CurrentPhase = Phase.Waiting; Passed = Collision = PlayerReacted = BrakeLightsActive = false;
             TargetPositionCorrect = PlayerInTargetZone = false; InsideTargetCornerCount = 0; FailureReason = "";
             ReactionTime = InitialSpeedKmh = BrakingResponseSpeedKmh = StoppingDistance = FollowingDistance = 0f;
             stableFollowStarted = stoppedSince = -1f; scenarioStartedAt = -1f; playerBrakeEventPosition = playerInitialPosition;
-<<<<<<< HEAD
-=======
             falseAlarmActive = false; falseAlarmDone = true; HideHint(); HideAlert();
             activeBrakeDelay = leadBrakeDelay; activeDeceleration = leadEmergencyDeceleration;
->>>>>>> parent of 2b12e44 (Revert "Updates")
             player.enabled = false; player.Body.isKinematic = playerWasKinematic;
             player.Body.linearVelocity = Vector3.zero; player.Body.angularVelocity = Vector3.zero;
             player.Body.position = playerInitialPosition; player.Body.rotation = playerInitialRotation;
@@ -614,12 +500,6 @@ namespace RoadSense.Scenarios
             leadBody.isKinematic = true;
             leadBody.position = leadInitialPosition; leadBody.rotation = leadInitialRotation;
             leadBody.transform.SetPositionAndRotation(leadInitialPosition, leadInitialRotation);
-<<<<<<< HEAD
-            leadCommandedSpeed = 0f; LeadSpeedKmh = 0f; SetBrakeLights(false);
-            if (resultCanvas) resultCanvas.gameObject.SetActive(false);
-            Physics.SyncTransforms(); player.enabled = true;
-        }
-=======
             leadHeading = leadStart.forward; leadHeading.y = 0f;
             leadHeading = leadHeading.sqrMagnitude > .001f ? leadHeading.normalized : Vector3.forward;
             waypointIndex = 0;
@@ -634,17 +514,11 @@ namespace RoadSense.Scenarios
             Physics.SyncTransforms(); player.enabled = true;
         }
 
->>>>>>> parent of 2b12e44 (Revert "Updates")
         void StopLead()
         {
             leadCommandedSpeed = 0f; LeadSpeedKmh = 0f; if (!leadBody) return;
             leadBody.isKinematic = true;
         }
-<<<<<<< HEAD
-        void SetBrakeLights(bool active) { BrakeLightsActive = active; foreach (var light in brakeLights) if (light) light.SetActive(active); }
-        static float HorizontalDistance(Vector3 a, Vector3 b) { a.y = b.y = 0f; return Vector3.Distance(a, b); }
-
-=======
 
         void SetBrakeLights(bool active) { BrakeLightsActive = active; foreach (var light in brakeLights) if (light) light.SetActive(active); }
         static float HorizontalDistance(Vector3 a, Vector3 b) { a.y = b.y = 0f; return Vector3.Distance(a, b); }
@@ -811,7 +685,6 @@ namespace RoadSense.Scenarios
             go.SetActive(false);
         }
 
->>>>>>> parent of 2b12e44 (Revert "Updates")
         public void EnsureResultUI()
         {
             if (resultCanvas && resultText) { WireResultButtons(); return; }
@@ -830,10 +703,7 @@ namespace RoadSense.Scenarios
             MakeButton(panel.transform, "TRY AGAIN (T)", new Vector2(-190, -280), StartScenario);
             MakeButton(panel.transform, "CHANGE SCENARIO", new Vector2(190, -280), ChangeScenario); go.SetActive(false);
         }
-<<<<<<< HEAD
-=======
 
->>>>>>> parent of 2b12e44 (Revert "Updates")
         void WireResultButtons()
         {
             foreach (var button in resultCanvas.GetComponentsInChildren<Button>(true))
@@ -842,10 +712,7 @@ namespace RoadSense.Scenarios
                 else if (button.name == "CHANGE SCENARIO Button") { button.onClick.RemoveListener(ChangeScenario); button.onClick.AddListener(ChangeScenario); }
             }
         }
-<<<<<<< HEAD
-=======
 
->>>>>>> parent of 2b12e44 (Revert "Updates")
         static Button MakeButton(Transform parent, string label, Vector2 position, UnityEngine.Events.UnityAction action)
         {
             var go = new GameObject(label + " Button", typeof(RectTransform), typeof(Image), typeof(Button)); go.transform.SetParent(parent, false);
@@ -856,8 +723,6 @@ namespace RoadSense.Scenarios
             var text = labelGo.GetComponent<Text>(); text.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf"); text.text = label; text.fontSize = 23; text.fontStyle = FontStyle.Bold; text.alignment = TextAnchor.MiddleCenter; text.color = Color.white;
             return button;
         }
-<<<<<<< HEAD
-=======
 
         // Score out of 100: reaction speed (35), came to a stop (35), target zone (20), safe gap (10). Collision = 0.
         int ComputeScore()
@@ -871,7 +736,6 @@ namespace RoadSense.Scenarios
             return Mathf.Clamp(Mathf.RoundToInt(score), 0, 100);
         }
 
->>>>>>> parent of 2b12e44 (Revert "Updates")
         void ShowResult()
         {
             EnsureResultUI();
@@ -884,25 +748,14 @@ namespace RoadSense.Scenarios
                 _ => "UNSAFE FOLLOWING DISTANCE"
             };
             string reaction = PlayerReacted ? $"{ReactionTime:0.00} seconds" : "NOT APPLIED";
-<<<<<<< HEAD
-            string responseSpeed = PlayerReacted ? $"{BrakingResponseSpeedKmh:0.0} km/h" : "N/A";
-            resultText.text = $"EMERGENCY BRAKING TEST\n{outcome}\n\nInitial Speed: {InitialSpeedKmh:0.0} km/h\nReaction Time: {reaction}\nSpeed at Brake Response: {responseSpeed}\nStopping Distance: {StoppingDistance:0.00} m\nTarget Zone: {(TargetPositionCorrect ? "SUCCESS" : "FAILED")}\nCollision: {(Collision ? "YES" : "NO")}\n\n{(Passed ? "PASS" : "FAIL")}";
-            resultText.color = Passed ? new Color(.3f, 1f, .55f) : new Color(1f, .38f, .38f); resultCanvas.gameObject.SetActive(true);
-        }
-=======
             int score = ComputeScore();
             resultText.text = $"EMERGENCY BRAKING TEST\n{outcome}\n\nReaction Time: {reaction}\nScore: {score}\nStatus: {(Passed ? "Passed" : "Incident")}";
             resultText.color = Passed ? new Color(.3f, 1f, .55f) : new Color(1f, .38f, .38f); resultCanvas.gameObject.SetActive(true);
         }
 
->>>>>>> parent of 2b12e44 (Revert "Updates")
         public void ChangeScenario()
         {
             DisarmScenario(); var menu = FindAnyObjectByType<ScenarioSelectionSystem>(FindObjectsInactive.Include); if (menu) menu.ReturnToScenarioSelection();
         }
     }
-<<<<<<< HEAD
 }
-=======
-}
->>>>>>> parent of 2b12e44 (Revert "Updates")
