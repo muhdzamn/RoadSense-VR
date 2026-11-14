@@ -1,59 +1,49 @@
+// Browser bridge: instead of a WebSocket backend, Unity talks to functions defined in
+// play/bridge.js (window.roadSenseCheckLogin / window.roadSenseSaveResult).
+// The C# side (TrainingResultReporter) does not need to change its protocol.
 var RoadSenseTrainingWebSocket = {
   $RoadSenseTrainingState: {
-    socket: null,
     gameObject: null
   },
+
+  // Called by Connect(): checks that someone is signed in on the website.
   RoadSenseTrainingConnect: function(gameObjectPtr, urlPtr, authenticationPtr) {
     var gameObject = UTF8ToString(gameObjectPtr);
-    var url = UTF8ToString(urlPtr);
-    var authentication = UTF8ToString(authenticationPtr);
-    if (RoadSenseTrainingState.socket) {
-      RoadSenseTrainingState.socket.onclose = null;
-      RoadSenseTrainingState.socket.close();
-    }
     RoadSenseTrainingState.gameObject = gameObject;
-    var socket;
-    try {
-      socket = new WebSocket(url);
-    } catch (error) {
+    var check = window.roadSenseCheckLogin;
+    if (typeof check !== 'function') {
+      SendMessage(gameObject, 'OnWebSocketError', 'Website bridge (bridge.js) is not loaded.');
+      return;
+    }
+    check().then(function(signedIn) {
+      if (signedIn) {
+        SendMessage(gameObject, 'OnWebSocketMessage', JSON.stringify({ type: 'authenticated' }));
+      } else {
+        SendMessage(gameObject, 'OnWebSocketMessage', JSON.stringify({ type: 'error', message: 'Sign in on the RoadSense website first.' }));
+      }
+    }).catch(function(error) {
       SendMessage(gameObject, 'OnWebSocketError', String(error));
-      return;
-    }
-    RoadSenseTrainingState.socket = socket;
-    socket.onopen = function() {
-      socket.send(authentication);
-    };
-    socket.onmessage = function(event) {
-      if (typeof event.data === 'string') {
-        SendMessage(gameObject, 'OnWebSocketMessage', event.data);
-      }
-    };
-    socket.onerror = function() {
-      SendMessage(gameObject, 'OnWebSocketError', 'Browser WebSocket connection failed.');
-    };
-    socket.onclose = function() {
-      SendMessage(gameObject, 'OnWebSocketClose', '');
-    };
+    });
   },
+
+  // Called for every finished scenario: saves the result to Firestore through the page.
   RoadSenseTrainingSend: function(jsonPtr) {
-    var socket = RoadSenseTrainingState.socket;
-    if (!socket || socket.readyState !== WebSocket.OPEN) {
-      if (RoadSenseTrainingState.gameObject) {
-        SendMessage(RoadSenseTrainingState.gameObject, 'OnWebSocketError', 'WebSocket is not connected.');
-      }
+    var json = UTF8ToString(jsonPtr);
+    var gameObject = RoadSenseTrainingState.gameObject;
+    var save = window.roadSenseSaveResult;
+    if (typeof save !== 'function') {
+      if (gameObject) SendMessage(gameObject, 'OnWebSocketError', 'Website bridge (bridge.js) is not loaded.');
       return;
     }
-    socket.send(UTF8ToString(jsonPtr));
+    save(json).then(function(reply) {
+      SendMessage(gameObject, 'OnWebSocketMessage', JSON.stringify(reply));
+    }).catch(function(error) {
+      SendMessage(gameObject, 'OnWebSocketError', String(error && error.message ? error.message : error));
+    });
   },
+
   RoadSenseTrainingClose: function() {
-    var socket = RoadSenseTrainingState.socket;
-    RoadSenseTrainingState.socket = null;
-    if (socket) {
-      socket.onclose = null;
-      socket.onmessage = null;
-      socket.onerror = null;
-      socket.close();
-    }
+    // Nothing to close: there is no socket any more.
   }
 };
 autoAddDeps(RoadSenseTrainingWebSocket, '$RoadSenseTrainingState');

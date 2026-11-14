@@ -127,6 +127,15 @@ namespace RoadSense.Sim
             lifetime = new CancellationTokenSource();
 #endif
         }
+
+#if UNITY_WEBGL && !UNITY_EDITOR
+        // NEW: in the browser build, connect to the website login as soon as the game starts.
+        async void Start()
+        {
+            await Connect(webSocketUrl, "browser");
+        }
+#endif
+
         public static void ReportCompleted(string scenarioName, string passFail, float durationSeconds)
         {
             EnsureInstance().Report(TrainingResultData.Capture(scenarioName, passFail, durationSeconds));
@@ -136,6 +145,10 @@ namespace RoadSense.Sim
             if (result == null || string.IsNullOrEmpty(result.submissionId) || !knownSubmissions.Add(result.submissionId)) return;
             pending.Add(result);
             Status = Connected ? "Saving result…" : "Result queued — connect with F2";
+#if UNITY_WEBGL && !UNITY_EDITOR
+            // NEW: if the connection was not ready yet, try again before saving.
+            if (!Connected && !connecting) await Connect(webSocketUrl, "browser");
+#endif
             await FlushPending();
         }
         public async void ConnectFromUi(string url, string code)
