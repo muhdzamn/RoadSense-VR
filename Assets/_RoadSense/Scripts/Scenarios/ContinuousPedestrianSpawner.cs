@@ -46,6 +46,8 @@ namespace RoadSense.Scenarios
         public float targetHeight = 1.7f;
         [Tooltip("Random +/- variation in metres, so the crowd is not identical.")]
         public float heightVariation = 0.08f;
+        [Tooltip("Switches renderers/animators on for each spawned pedestrian, in case the source object was hidden (e.g. a scene object).")]
+        public bool forceVisible = true;
 
         [Header("Start Behaviour")]
         public bool startWhenPlayerEntersDetectionZone = true;
@@ -156,6 +158,7 @@ namespace RoadSense.Scenarios
             Transform parent = participantRoot ? participantRoot : transform;
             var go = Instantiate(prefab, a, Quaternion.LookRotation(dir), parent);
             go.SetActive(true);
+            if (forceVisible) ForceVisible(go);
             if (normalizeHeight) NormalizeHeight(go);
             active.Add(go);
 
@@ -197,6 +200,19 @@ namespace RoadSense.Scenarios
 
             active.Remove(go);
             if (go) Destroy(go);
+        }
+
+        void ForceVisible(GameObject root)
+        {
+            foreach (var r in root.GetComponentsInChildren<Renderer>(true))
+            {
+                if (!r) continue;
+                r.enabled = true;
+                for (Transform t = r.transform; t && t != root.transform.parent; t = t.parent)
+                    t.gameObject.SetActive(true);
+            }
+            foreach (var a in root.GetComponentsInChildren<Animator>(true))
+                if (a) a.enabled = true;
         }
 
         void NormalizeHeight(GameObject go)

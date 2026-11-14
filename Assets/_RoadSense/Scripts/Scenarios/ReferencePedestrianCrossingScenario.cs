@@ -28,6 +28,14 @@ namespace RoadSense.Scenarios
         public float passMargin = 1f;
         [Tooltip("Safety net: the result also appears once the car is this far past the stop line.")]
         public float passFallbackDistance = 15f;
+        [Tooltip("The pedestrians only start crossing once the car is this close (in metres) to the stop line.")]
+        public float approachTriggerDistance = 30f;
+        [Tooltip("A stop only counts if the car stops within this distance before the stop line.")]
+        public float maxStopDistanceFromLine = 15f;
+
+        [Header("Result Screen")]
+        [Tooltip("Restarts the scenario (same as the TRY AGAIN button).")]
+        public Key resetKey = Key.T;
 
         public Phase CurrentPhase { get; private set; } = Phase.Ready;
         public bool PedestrianMoving { get; private set; }
@@ -101,6 +109,13 @@ namespace RoadSense.Scenarios
 
         void Update()
         {
+            var keyboard = Keyboard.current;
+            if (keyboard != null && keyboard[resetKey].wasPressedThisFrame
+                && CurrentPhase != Phase.Ready && CurrentPhase != Phase.WaitingForApproach)
+            {
+                ResetScenario();
+                return;
+            }
             if (CurrentPhase != Phase.Crossing && CurrentPhase != Phase.Cleared) return;
             EnsureUI();
 
@@ -120,7 +135,7 @@ namespace RoadSense.Scenarios
                 if (ReactionTime == 0 && player.BrakeInputActive) ReactionTime = Time.time - activatedAt;
 
                 float before = Vector3.Dot(stopLine.position - player.transform.position, crossingCenter.forward);
-                if (!StoppedBeforeCrossing && before > .1f && player.SpeedKmh <= 1f)
+                if (!StoppedBeforeCrossing && before > .1f && before <= maxStopDistanceFromLine && player.SpeedKmh <= 1f)
                 {
                     if (stoppedSince < 0) stoppedSince = Time.time;
                     if (Time.time - stoppedSince >= .6f) StoppedBeforeCrossing = true;
@@ -137,9 +152,12 @@ namespace RoadSense.Scenarios
 
             if (ui)
             {
-                message.text = CurrentPhase == Phase.Crossing
-                    ? (StoppedBeforeCrossing ? "WAIT — PEDESTRIANS CROSSING" : "PEDESTRIANS CROSSING AHEAD — SLOW DOWN")
-                    : "CROSSING CLEAR — CONTINUE DRIVING";
+                string crossingMsg = StoppedBeforeCrossing
+                    ? "WAIT — PEDESTRIANS CROSSING"
+                    : (player.SpeedKmh <= 1f && DistanceBeforeStopLine() > maxStopDistanceFromLine
+                        ? "TOO FAR — MOVE UP TO THE STOP LINE, THEN STOP"
+                        : "PEDESTRIANS CROSSING AHEAD — SLOW DOWN");
+                message.text = CurrentPhase == Phase.Crossing ? crossingMsg : "CROSSING CLEAR — CONTINUE DRIVING";
                 message.color = CurrentPhase == Phase.Cleared ? new Color(.35f, 1f, .6f) : new Color(1f, .8f, .2f);
                 metrics.text = "";
                 metrics.gameObject.SetActive(false);
@@ -192,6 +210,12 @@ namespace RoadSense.Scenarios
                 d.y = 0f;
             }
             return d.sqrMagnitude > .0001f ? d.normalized : Vector3.forward;
+        }
+
+        // Metres the car is still before the stop line along the road (negative = already past it).
+        float DistanceBeforeStopLine()
+        {
+            return Vector3.Dot(stopLine.position - player.transform.position, crossingCenter.forward);
         }
 
         bool HasPassedCrossing()
@@ -321,7 +345,7 @@ namespace RoadSense.Scenarios
         {
             if (CurrentPhase != Phase.WaitingForApproach && CurrentPhase != Phase.Crossing && CurrentPhase != Phase.Cleared) return;
             if (!IsPlayer(other)) return;
-            if (approach) { if (CurrentPhase == Phase.WaitingForApproach) StartCrossing(); }
+            if (approach) { if (CurrentPhase == Phase.WaitingForApproach && DistanceBeforeStopLine() <= approachTriggerDistance) StartCrossing(); }
             else if (CurrentPhase == Phase.Crossing && !StoppedBeforeCrossing) Finish(false, "Failed to Stop for Pedestrian");
         }
 
@@ -349,18 +373,6 @@ namespace RoadSense.Scenarios
         bool IsPlayer(Collider c) => c && (c.attachedRigidbody == player.Body || c.transform.root == player.transform.root);
         bool IsPlayer(GameObject go) => go && (go == player.gameObject || go.transform.root == player.transform.root || go.GetComponentInParent<Rigidbody>() == player.Body);
 
-        // Score out of 100: reaction speed (35), stopped before the crossing (35), pedestrians crossed safely (20), clean pass (10). Collision = 0.
-        int ComputeScore()
-        {
-            if (PedestrianCollision) return 0;
-            float score = 0f;
-            if (ReactionTime > 0f) score += 35f * Mathf.Clamp01((2f - ReactionTime) / 1.5f);   // full marks at 0.5 s or faster, none at 2 s or slower
-            if (StoppedBeforeCrossing) score += 35f;
-            if (PedestrianCrossedSafely) score += 20f;
-            if (Passed) score += 10f;
-            return Mathf.Clamp(Mathf.RoundToInt(score), 0, 100);
-        }
-
         void Finish(bool pass, string reason)
         {
             if (CurrentPhase == Phase.Result) return;
@@ -379,14 +391,33 @@ namespace RoadSense.Scenarios
             message.gameObject.SetActive(false);
             resultPanel.SetActive(true);
 
-            string reaction = ReactionTime > 0f ? $"{ReactionTime:0.00} s" : "NOT APPLIED";
-            metrics.text = $"PEDESTRIAN CROSSING TEST\n\nReaction Time: {reaction}\nScore: {ComputeScore()}\nStatus: {(pass ? "Passed" : "Incident")}";
+            string outcome = pass ? "PEDESTRIANS GIVEN WAY" : reason switch
+            {
+                "Pedestrian Collision" => "COLLISION DETECTED",
+                "Failed to Stop for Pedestrian" => "FAILED TO STOP FOR PEDESTRIANS",
+                "Unsafe Passing During Crossing" => "UNSAFE PASSING DURING CROSSING",
+                _ => string.IsNullOrEmpty(reason) ? "INCIDENT" : reason.ToUpperInvariant()
+            };
+            string reaction = ReactionTime > 0f ? $"{ReactionTime:0.00} seconds" : "NOT APPLIED";
+            metrics.text = $"PEDESTRIAN CROSSING\n{outcome}\n\nReaction Time: {reaction}\nScore: {ComputeScore()}\nStatus: {(pass ? "Passed" : "Incident")}";
             metrics.color = pass ? new Color(.3f, 1f, .55f) : new Color(1f, .38f, .38f);
             metrics.gameObject.SetActive(true);
             retry.gameObject.SetActive(true);
             change.gameObject.SetActive(true);
 
             TrainingResultReporter.ReportCompleted("Pedestrian Crossing", pass ? "PASS" : "FAIL", scenarioStartedAt >= 0 ? Mathf.Max(0f, Time.time - scenarioStartedAt) : -1f);
+        }
+
+        // Score out of 100: reaction (30), stopped before the crossing (40), waited safely (20), drove on after it cleared (10). Collision = 0.
+        int ComputeScore()
+        {
+            if (PedestrianCollision) return 0;
+            float score = 0f;
+            if (ReactionTime > 0f) score += 30f * Mathf.Clamp01((3f - ReactionTime) / 2f);   // full marks at 1 s or faster, none at 3 s or slower
+            if (StoppedBeforeCrossing) score += 40f;
+            if (PedestrianCrossedSafely) score += 20f;
+            if (Passed) score += 10f;
+            return Mathf.Clamp(Mathf.RoundToInt(score), 0, 100);
         }
 
         void EnsureUI()
@@ -408,19 +439,22 @@ namespace RoadSense.Scenarios
             var panelRect = resultPanel.GetComponent<RectTransform>();
             panelRect.anchorMin = panelRect.anchorMax = new Vector2(.5f, .5f);
             panelRect.anchoredPosition = Vector2.zero;
-            panelRect.sizeDelta = new Vector2(800, 620);
+            panelRect.sizeDelta = new Vector2(860, 690);
             resultPanel.GetComponent<Image>().color = new Color(.025f, .04f, .075f, .97f);
 
             metrics = MakeText(resultPanel.transform, "Result Details", 31, Vector2.zero, new Vector2(720, 470));
+            metrics.fontSize = 30;
+            metrics.fontStyle = FontStyle.Normal;
+            metrics.lineSpacing = 1.12f;
             var metricsRect = metrics.rectTransform;
             metricsRect.anchorMin = new Vector2(.05f, .22f);
-            metricsRect.anchorMax = new Vector2(.95f, .95f);
+            metricsRect.anchorMax = new Vector2(.95f, .96f);
             metricsRect.offsetMin = metricsRect.offsetMax = Vector2.zero;
             metrics.gameObject.SetActive(false);
 
-            retry = MakeButton(resultPanel.transform, "TRY AGAIN", new Vector2(-180, -245));
+            retry = MakeButton(resultPanel.transform, "TRY AGAIN (T)", new Vector2(-190, -280));
             retry.onClick.AddListener(ResetScenario);
-            change = MakeButton(resultPanel.transform, "CHANGE SCENARIO", new Vector2(180, -245));
+            change = MakeButton(resultPanel.transform, "CHANGE SCENARIO", new Vector2(190, -280));
             change.onClick.AddListener(() =>
             {
                 DisarmScenario();
@@ -453,9 +487,9 @@ namespace RoadSense.Scenarios
             var r = go.GetComponent<RectTransform>();
             r.anchorMin = r.anchorMax = new Vector2(.5f, .5f);
             r.anchoredPosition = pos;
-            r.sizeDelta = new Vector2(330, 76);
+            r.sizeDelta = new Vector2(350, 76);
             go.GetComponent<Image>().color = new Color(.16f, .43f, .82f);
-            var t = MakeText(go.transform, "Label", 22, Vector2.zero, new Vector2(310, 70));
+            var t = MakeText(go.transform, "Label", 23, Vector2.zero, new Vector2(330, 70));
             t.text = label;
             t.rectTransform.anchorMin = Vector2.zero;
             t.rectTransform.anchorMax = Vector2.one;
