@@ -481,8 +481,7 @@ namespace RoadSense.Scenarios
             CurrentPhase = Phase.Result; IsArmed = false; HideHint(); HideAlert();
             StoppingDistance = HorizontalDistance(playerBrakeEventPosition, player.Body.position);
             StopLead(); player.Body.linearVelocity = Vector3.zero; player.Body.angularVelocity = Vector3.zero; player.Body.isKinematic = true; player.enabled = false; ShowResult();
-            TrainingResultReporter.ReportCompleted("Emergency Braking", Passed ? "PASS" : "FAIL", scenarioStartedAt >= 0f ? Mathf.Max(0f, Time.time - scenarioStartedAt) : -1f);
-        }
+            TrainingResultReporter.ReportCompleted("Emergency Braking", Passed ? "PASS" : "FAIL", scenarioStartedAt >= 0f ? Mathf.Max(0f, Time.time - scenarioStartedAt) : -1f, ReactionTime, ComputeScore());        }
 
         void ResetStateAndVehicles()
         {

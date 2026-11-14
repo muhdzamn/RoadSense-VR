@@ -153,7 +153,7 @@ namespace RoadSense.Scenarios
             if (ui)
             {
                 string crossingMsg = StoppedBeforeCrossing
-                    ? "WAIT — PEDESTRIANS CROSSING"
+                    ? "WAIT — PEDESTRIAN IS CROSSING"
                     : (player.SpeedKmh <= 1f && DistanceBeforeStopLine() > maxStopDistanceFromLine
                         ? "TOO FAR — MOVE UP TO THE STOP LINE, THEN STOP"
                         : "PEDESTRIANS CROSSING AHEAD — SLOW DOWN");
@@ -405,8 +405,7 @@ namespace RoadSense.Scenarios
             retry.gameObject.SetActive(true);
             change.gameObject.SetActive(true);
 
-            TrainingResultReporter.ReportCompleted("Pedestrian Crossing", pass ? "PASS" : "FAIL", scenarioStartedAt >= 0 ? Mathf.Max(0f, Time.time - scenarioStartedAt) : -1f);
-        }
+            TrainingResultReporter.ReportCompleted("Pedestrian Crossing", pass ? "PASS" : "FAIL", scenarioStartedAt >= 0 ? Mathf.Max(0f, Time.time - scenarioStartedAt) : -1f, ReactionTime, ComputeScore());        }
 
         // Score out of 100: reaction (30), stopped before the crossing (40), waited safely (20), drove on after it cleared (10). Collision = 0.
         int ComputeScore()

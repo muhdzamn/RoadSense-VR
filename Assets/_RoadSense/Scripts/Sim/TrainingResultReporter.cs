@@ -19,10 +19,10 @@ namespace RoadSense.Sim
     public sealed class TrainingResultData
     {
         public string submissionId, scenarioName, result;
-        public float score, duration, rulesScore, controlScore, parkingScore, safetyScore;
-        public bool hasScore, hasDuration, hasRulesScore, hasControlScore, hasParkingScore, hasSafetyScore;
+        public float score, duration, reaction, rulesScore, controlScore, parkingScore, safetyScore;
+        public bool hasScore, hasDuration, hasReaction, hasRulesScore, hasControlScore, hasParkingScore, hasSafetyScore;
 
-        public static TrainingResultData Capture(string scenarioName, string passFail, float durationSeconds)
+        public static TrainingResultData Capture(string scenarioName, string passFail, float durationSeconds, float reactionSeconds = -1f, int scoreOverride = -1)
         {
             var data = new TrainingResultData
             {
@@ -30,7 +30,9 @@ namespace RoadSense.Sim
                 scenarioName = scenarioName,
                 result = passFail == "PASS" || passFail == "FAIL" ? passFail : null,
                 duration = durationSeconds,
-                hasDuration = durationSeconds >= 0f && float.IsFinite(durationSeconds)
+                hasDuration = durationSeconds >= 0f && float.IsFinite(durationSeconds),
+                reaction = reactionSeconds,
+                hasReaction = reactionSeconds > 0f && float.IsFinite(reactionSeconds)
             };
             var scoring = DrivingScore.Instance;
             if (scoring)
@@ -41,6 +43,8 @@ namespace RoadSense.Sim
                 data.hasParkingScore = true; data.parkingScore = scoring.parking;
                 data.hasSafetyScore = true; data.safetyScore = scoring.safety;
             }
+            // The scenario's own score (the one shown on its result screen) wins over the global DrivingScore.
+            if (scoreOverride >= 0) { data.hasScore = true; data.score = scoreOverride; }
             return data;
         }
 
@@ -53,6 +57,7 @@ namespace RoadSense.Sim
             if (!string.IsNullOrEmpty(result)) Add(json, "result", result);
             if (hasScore) Add(json, "score", score);
             if (hasDuration) Add(json, "duration", duration);
+            if (hasReaction) Add(json, "reaction", reaction);
             if (hasRulesScore) Add(json, "rulesScore", rulesScore);
             if (hasControlScore) Add(json, "controlScore", controlScore);
             if (hasParkingScore) Add(json, "parkingScore", parkingScore);
@@ -136,9 +141,9 @@ namespace RoadSense.Sim
         }
 #endif
 
-        public static void ReportCompleted(string scenarioName, string passFail, float durationSeconds)
+        public static void ReportCompleted(string scenarioName, string passFail, float durationSeconds, float reactionSeconds = -1f, int scoreOverride = -1)
         {
-            EnsureInstance().Report(TrainingResultData.Capture(scenarioName, passFail, durationSeconds));
+            EnsureInstance().Report(TrainingResultData.Capture(scenarioName, passFail, durationSeconds, reactionSeconds, scoreOverride));
         }
         public async void Report(TrainingResultData result)
         {
