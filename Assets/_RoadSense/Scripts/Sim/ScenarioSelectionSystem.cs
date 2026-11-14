@@ -52,6 +52,20 @@ public sealed class ScenarioSelectionSystem : MonoBehaviour
         timeScaleBeforeMenu = Time.timeScale;
         BuildInterface();
         EnterScenarioSelection();
+        yield return null;      // NEW: let the scenario objects finish their own Start
+        LaunchFromUrl();        // NEW: start the scenario chosen on the website, if any
+    }
+
+    // NEW: reads ?scenario=... from the page URL (see LaunchParams.cs)
+    void LaunchFromUrl()
+    {
+        switch (LaunchParams.Scenario)
+        {
+            case "reverse":    StartReverseParking();     break;
+            case "emergency":  StartEmergencyBraking();   break;
+            case "pedestrian": StartPedestrianCrossing(); break;
+            case "free":       StartFreePlay();           break;
+        }
     }
 
     void BuildInterface()
