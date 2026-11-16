@@ -44,6 +44,8 @@ namespace RoadSense.Sim
         int violationsAtStart;
         int lightsPassedClean;
         bool laneChangeDone;
+        float lessonStartedAt = -1f;
+        bool completionReported;
 
         void Awake() => Instance = this;
 
@@ -89,6 +91,7 @@ namespace RoadSense.Sim
             if (i < 0 || i >= lessons.Count) return;
             FreeDrive = false; Paused = false;
             lessonIndex = i; stepIndex = 0;
+            lessonStartedAt = Time.time; completionReported = false;
             foreach (Step st in lessons[i].steps) st.heldSince = -1f;
             lightsPassedClean = 0; laneChangeDone = false;
             DrivingScore.Instance?.ResetScore();
@@ -100,6 +103,7 @@ namespace RoadSense.Sim
         public void StartFreeDrive()
         {
             lessonIndex = -1; FreeDrive = true; Paused = false;
+            lessonStartedAt = -1f; completionReported = false;
             Navigation.Instance?.Clear();
             DrivingScore.Instance?.ResetScore();
             Show("Free Drive. Explore the city. Press 1-8 for lessons.", 5f);
@@ -107,12 +111,17 @@ namespace RoadSense.Sim
 
         void Complete()
         {
+            if (completionReported) return;
+            completionReported = true;
+            string completedScenario = Current != null ? Current.title : "Lesson";
+            float duration = lessonStartedAt >= 0f ? Mathf.Max(0f, Time.time - lessonStartedAt) : -1f;
             int score = DrivingScore.Instance != null ? DrivingScore.Instance.Overall : 100;
             Progress.LessonsCompleted = Mathf.Max(Progress.LessonsCompleted, lessonIndex + 1);
             Progress.BestScore = score;
             Show($"Lesson {lessonIndex + 1} complete.  Score {score}/100.  Press Enter for the next lesson.", 8f);
             Instructor.Instance?.Say(score >= 80 ? "Excellent lesson. You are ready for the next one." : "Lesson finished. Review the warnings and try to improve your score.");
             Navigation.Instance?.Clear();
+            TrainingResultReporter.ReportCompleted(completedScenario, null, duration);
             lessonIndex = -1; Paused = true;
             if (Progress.FreeDriveUnlocked) Show("All lessons complete. Free Drive unlocked: press F.", 8f);
         }

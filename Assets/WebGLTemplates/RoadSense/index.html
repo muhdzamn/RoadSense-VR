@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{{ PRODUCT_NAME }}} — Browser Driving Simulator</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root { color-scheme: dark; font-family: Inter, Segoe UI, Arial, sans-serif; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; background: #080e18; color: #eef4ff; }
+    body { display: grid; place-items: center; overflow-x: hidden; }
+    #shell { width: min(100vw, 1280px, calc((100vh - 122px) * 16 / 9)); padding: 18px; }
+    #brand { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 0 0 12px; }
+    #brand strong { font-size: 22px; letter-spacing: .02em; }
+    #brand span { color: #9fb1ca; font-size: 13px; }
+    #frame { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #101b2d; border: 1px solid #263b59; border-radius: 10px; overflow: hidden; box-shadow: 0 18px 55px #0008; }
+    canvas { display: block; width: 100%; height: 100%; outline: none; }
+    #loading, #error { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 18px; padding: 30px; background: radial-gradient(circle at 50% 30%, #172c49, #080e18 72%); text-align: center; }
+    #loading h1, #error h1 { margin: 0; font-size: clamp(28px, 5vw, 48px); }
+    #loading p, #error p { margin: 0; color: #b5c6de; max-width: 520px; line-height: 1.55; }
+    #track { width: min(460px, 75vw); height: 10px; border-radius: 20px; background: #24344b; overflow: hidden; }
+    #fill { width: 0; height: 100%; background: linear-gradient(90deg, #3185f5, #62c9ff); transition: width .15s ease; }
+    #percent { font-variant-numeric: tabular-nums; color: #dce9fb; }
+    #error { display: none; background: #1c1015f5; }
+    #error h1 { color: #ff9d9d; font-size: 28px; }
+    #footer { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding-top: 12px; color: #9fb1ca; font-size: 13px; line-height: 1.5; }
+    button { border: 1px solid #385a85; background: #172b46; color: #eef4ff; border-radius: 7px; padding: 9px 14px; cursor: pointer; }
+    button:hover { background: #21416b; }
+    #fullscreen { visibility: hidden; flex: 0 0 auto; }
+    @media (max-width: 700px) { #shell { padding: 8px; } #brand span { display: none; } #footer { font-size: 12px; } }
+  </style>
+</head>
+<body>
+  <main id="shell">
+    <div id="brand"><strong>{{{ PRODUCT_NAME }}}</strong><span>Desktop browser driving simulator · v{{{ PRODUCT_VERSION }}}</span></div>
+    <div id="frame">
+      <canvas id="unity-canvas" width="{{{ WIDTH }}}" height="{{{ HEIGHT }}}" tabindex="0" aria-label="RoadSense driving simulator"></canvas>
+      <section id="loading" aria-live="polite">
+        <h1>{{{ PRODUCT_NAME }}}</h1>
+        <p>Loading the driving city, Porsche, scenarios, and controls.</p>
+        <div id="track" role="progressbar" aria-label="Loading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="fill"></div></div>
+        <div id="percent">0%</div>
+        <p>Large first loads can take a minute. The simulator will start automatically.</p>
+      </section>
+      <section id="error" aria-live="assertive"><h1>Unable to start RoadSense</h1><p id="errorText"></p><p>Try a current desktop Chrome or Edge browser with WebGL 2 enabled.</p></section>
+    </div>
+    <div id="footer">
+      <div><strong>Controls:</strong> WASD / arrows drive · Space brake · C camera · R reverse · Esc settings · F2 history<br>Click the simulator to enable keyboard and browser audio.</div>
+      <button id="fullscreen" type="button">Fullscreen</button>
+    </div>
+  </main>
+  <script>
+    const canvas = document.getElementById('unity-canvas');
+    const loading = document.getElementById('loading');
+    const fill = document.getElementById('fill');
+    const percent = document.getElementById('percent');
+    const track = document.getElementById('track');
+    const fullscreen = document.getElementById('fullscreen');
+    const buildUrl = 'Build';
+    const config = {
+      arguments: [],
+      dataUrl: buildUrl + '/{{{ DATA_FILENAME }}}',
+      frameworkUrl: buildUrl + '/{{{ FRAMEWORK_FILENAME }}}',
+      codeUrl: buildUrl + '/{{{ CODE_FILENAME }}}',
+      streamingAssetsUrl: 'StreamingAssets',
+      companyName: {{{ JSON.stringify(COMPANY_NAME) }}},
+      productName: {{{ JSON.stringify(PRODUCT_NAME) }}},
+      productVersion: {{{ JSON.stringify(PRODUCT_VERSION) }}},
+      autoSyncPersistentDataPath: true,
+      showBanner: function(message, type) {
+        if (type === 'error') {
+          document.getElementById('errorText').textContent = String(message);
+          document.getElementById('error').style.display = 'grid';
+          loading.style.display = 'none';
+        } else console.warn(message);
+      }
+    };
+    canvas.addEventListener('pointerdown', () => canvas.focus());
+    canvas.addEventListener('contextmenu', event => event.preventDefault());
+    window.addEventListener('keydown', event => {
+      if (document.activeElement === canvas && ['ArrowUp','ArrowDown','ArrowLeft','ArrowRight',' '].includes(event.key)) event.preventDefault();
+    });
+    const loader = document.createElement('script');
+    loader.src = buildUrl + '/{{{ LOADER_FILENAME }}}';
+    loader.onload = () => {
+      createUnityInstance(canvas, config, progress => {
+        const value = Math.round(progress * 100);
+        fill.style.width = value + '%';
+        percent.textContent = value + '%';
+        track.setAttribute('aria-valuenow', String(value));
+      }).then(instance => {
+        loading.style.display = 'none';
+        fullscreen.style.visibility = 'visible';
+        fullscreen.onclick = () => instance.SetFullscreen(1);
+        canvas.focus();
+        window.roadSenseUnity = instance;
+      }).catch(error => config.showBanner(error, 'error'));
+    };
+    loader.onerror = () => config.showBanner('The game loader could not be downloaded. Check your connection and reload.', 'error');
+    document.body.appendChild(loader);
+  </script>
+</body>
+</html>

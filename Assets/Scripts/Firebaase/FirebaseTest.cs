@@ -1,3 +1,4 @@
+#if !UNITY_WEBGL
 using System.Collections.Generic;
 using UnityEngine;
 using Firebase;
@@ -67,3 +68,16 @@ public class FirebaseTest : MonoBehaviour
             });
     }
 }
+#else
+using UnityEngine;
+
+// Native Firebase SDK plugins are not WebGL-compatible. Production history uses
+// the authenticated Node backend through TrainingResultReporter instead.
+public class FirebaseTest : MonoBehaviour
+{
+    private void Start()
+    {
+        Debug.Log("Native Firebase test disabled in WebGL; training history uses the backend WebSocket bridge.");
+    }
+}
+#endif
