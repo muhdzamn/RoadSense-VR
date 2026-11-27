@@ -27,6 +27,7 @@
     #footer { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding-top: 12px; color: #9fb1ca; font-size: 13px; line-height: 1.5; }
     button { border: 1px solid #385a85; background: #172b46; color: #eef4ff; border-radius: 7px; padding: 9px 14px; cursor: pointer; }
     button:hover { background: #21416b; }
+    button:disabled { opacity: .45; cursor: not-allowed; background: #172b46; } /* Enter VR before a headset is found */
     #fullscreen { visibility: hidden; flex: 0 0 auto; }
     @media (max-width: 700px) { #shell { padding: 8px; } #brand span { display: none; } #footer { font-size: 12px; } }
   </style>
@@ -46,8 +47,12 @@
       <section id="error" aria-live="assertive"><h1>Unable to start RoadSense</h1><p id="errorText"></p><p>Try a current desktop Chrome or Edge browser with WebGL 2 enabled.</p></section>
     </div>
     <div id="footer">
-      <div><strong>Controls:</strong> WASD / arrows drive · Space brake · C camera · R reverse · Esc settings · F2 history<br>Click the simulator to enable keyboard and browser audio.</div>
-      <button id="fullscreen" type="button">Fullscreen</button>
+      <div><strong>Controls:</strong> WASD / arrows drive · Space brake · C camera · R reverse · Esc settings · F2 history · F3 wheel setup<br>Click the simulator to enable keyboard and browser audio.</div>
+      <div>
+        <!-- WebXR: enabled only when the browser reports immersive-vr support (headset + Link). -->
+        <button id="entervr" type="button" disabled title="Connect a headset (Quest Link / Air Link) to enable">Enter VR</button>
+        <button id="fullscreen" type="button">Fullscreen</button>
+      </div>
     </div>
   </main>
   <script>
@@ -80,6 +85,21 @@
     canvas.addEventListener('contextmenu', event => event.preventDefault());
     window.addEventListener('keydown', event => {
       if (document.activeElement === canvas && ['ArrowUp','ArrowDown','ArrowLeft','ArrowRight',' '].includes(event.key)) event.preventDefault();
+    });
+    // ---- WebXR (com.de-panther.webxr) ----
+    // The package's webxr.jspre fires 'onVRSupportedCheck' once Unity has started and the
+    // browser has checked navigator.xr.isSessionSupported('immersive-vr').
+    // Entering VR MUST come from a real click (browser rule), so it is an HTML button.
+    const enterVR = document.getElementById('entervr');
+    document.addEventListener('onVRSupportedCheck', event => {
+      enterVR.disabled = !event.detail.supported;
+      enterVR.title = event.detail.supported ? 'Start the immersive VR session' : 'No VR headset detected by the browser';
+      console.log('[RoadSense] WebXR immersive-vr supported:', event.detail.supported);
+    });
+    enterVR.addEventListener('click', () => {
+      const unity = window.roadSenseUnity;
+      if (unity && unity.Module && unity.Module.WebXR && unity.Module.WebXR.toggleVR) unity.Module.WebXR.toggleVR();
+      else console.warn('[RoadSense] WebXR is not available in this build.');
     });
     const loader = document.createElement('script');
     loader.src = buildUrl + '/WebGLBuild.loader.js';

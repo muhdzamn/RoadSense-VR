@@ -12,6 +12,7 @@ EditorBuildSettings:
     path: Assets/_RoadSense/Scenes/driving.unity
     guid: aaf8b18e77507864db528a2c8d3e7da1
   m_configObjects:
+    WebXR.Settings: {fileID: 11400000, guid: 2389e22a8f33df842b709ffda565dd60, type: 2}
     com.unity.adaptivePerformance.basic.provider_settings: {fileID: 11400000, guid: 339b30b3792a07545947f1e616413540, type: 2}
     com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: 0b4be970980db3f4b9b3ff535243a451, type: 2}
     com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000, guid: aba624b3cd0eb794f8eef873bceb4a3b, type: 2}

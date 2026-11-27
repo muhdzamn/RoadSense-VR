@@ -68,7 +68,8 @@ namespace RoadSense.Sim
             }
 
             var keyboard = Keyboard.current;
-            if (keyboard != null && keyboard[Key.V].wasPressedThisFrame) Recenter();
+            var wheel = RoadSense.Hardware.WheelInput.Current;
+            if (keyboard != null && keyboard[Key.V].wasPressedThisFrame || wheel && wheel.RecenterPressed) Recenter();
             if (!hasOrigin && Time.unscaledTime - activeSince > 1f) Recenter();   // first-time centering
 
             if (Time.unscaledTime >= nextCanvasScan)

@@ -29,7 +29,22 @@ namespace RoadSense.Scenarios
         public float zoneBoundaryTolerance = .12f, evaluationDeadlineSeconds = 12f;
         public Key resetKey = Key.T;
 
-        // ---- NEW: unpredictable events ----
+        // ---- NEW: target zone placement ----
+        [Header("Target Zone")]
+        [Tooltip("Height of the red zone above the road surface (raise it if the zone flickers).")]
+        public float zoneHeightAboveRoad = 0.05f;
+
+        [Header("Fixed Stop Points (BMW stops at the same place every run)")]
+        [Tooltip("Empty objects placed on the road, in the BMW's lane, ahead of its start. Each run the BMW brakes so it stops exactly on one of them. Leave empty to keep the old random braking.")]
+        public Transform[] fixedStopPoints = Array.Empty<Transform>();
+        [Tooltip("On = pick a random stop point each run. Off = use them in order.")]
+        public bool randomizeStopPoint = false;
+        [Tooltip("Stop points closer than this to the BMW's start (metres) are ignored.")]
+        public float minStopDistanceAhead = 30f;
+        [Tooltip("Hardest braking allowed when aiming for a stop point (m/s2).")]
+        public float maxFixedStopDeceleration = 14f;
+
+        // ---- unpredictable events ----
         [Header("Randomisation (unpredictable events)")]
         [Tooltip("When on, every run uses a random brake moment and brake force instead of the fixed values above.")]
         public bool randomizeEvent = true;
@@ -54,7 +69,7 @@ namespace RoadSense.Scenarios
         [Tooltip("Gap in metres the lead car tries to keep to the driver while following (centre to centre).")]
         public float desiredFollowGap = 12f;                              // was 19
         [Tooltip("Lead car starts this many metres ahead of the player (centre to centre). Keep at 10 m or more.")]
-        public float startGap = 12f;                                      // NEW
+        public float startGap = 12f;
 
         [Header("Lead Car Road Following")]
         [Tooltip("Keeps the lead car on the road surface (follows slopes and bridges) instead of driving at a fixed height.")]
@@ -102,6 +117,8 @@ namespace RoadSense.Scenarios
         Vector3 leadHeading = Vector3.forward;
         int waypointIndex;
         Quaternion zoneInitialRotation;
+        Transform activeStopPoint;
+        int stopPointCursor;
 
         // random event state
         float activeBrakeDelay, activeDeceleration, falseAlarmAt = -1f, falseAlarmEnd = -1f;
@@ -185,7 +202,7 @@ namespace RoadSense.Scenarios
                         SetBrakeLights(true);
                     }
 
-                    if (elapsed >= activeBrakeDelay)
+                    if (ShouldBrakeNow(elapsed))
                     {
                         emergencyBrakeTrigger.RequestEmergencyBraking();
                         // the trigger script may ignore the request, so start the emergency directly if it did
@@ -326,6 +343,7 @@ namespace RoadSense.Scenarios
             emergencyBrakeTrigger.gameObject.SetActive(true);
             leadBody.gameObject.SetActive(true); ResetStateAndVehicles(); IsArmed = true;
             ApplyRandomization();
+            PickStopPoint();
             CurrentPhase = Phase.Following; stableFollowStarted = -1f; scenarioStartedAt = Time.time;
             leadCommandedSpeed = 0f; LeadSpeedKmh = 0f;          // lead waits until the driver is moving
             Debug.Log($"[EmergencyBraking] started. Lead active={leadBody.gameObject.activeInHierarchy}, lead pos={leadBody.position}, player pos={player.Body.position}, gap={Vector3.Dot(leadBody.position - player.Body.position, leadHeading):0.0} m", this);
@@ -429,8 +447,72 @@ namespace RoadSense.Scenarios
             CurrentPhase = Phase.EmergencyBraking; brakeStarted = Time.time; stoppedSince = -1f;
             InitialSpeedKmh = player.SpeedKmh; playerBrakeEventPosition = player.Body.position; StoppingDistance = 0f; SetBrakeLights(true);
 
+            AimBrakingAtStopPoint();          // exact braking force so the BMW stops on the stop point
             if (moveZoneToSafeStop) PlaceZoneBehindLeadStop();
+            SnapZoneToRoad();          // lay the zone flat on the road surface (works whether or not the zone moved)
             SetZoneVisible(true);
+        }
+
+        // ---------- Fixed stop points ----------
+        bool UsingFixedStop => activeStopPoint != null;
+
+        void PickStopPoint()
+        {
+            activeStopPoint = null;
+            if (fixedStopPoints == null || fixedStopPoints.Length == 0) return;
+
+            var usable = fixedStopPoints
+                .Where(p => p && Vector3.Dot(p.position - leadInitialPosition, leadHeading) >= minStopDistanceAhead)
+                .ToList();
+            if (usable.Count == 0)
+            {
+                Debug.LogWarning("[EmergencyBraking] No fixed stop point is far enough ahead of the BMW start (see Min Stop Distance Ahead) - using random braking instead.", this);
+                return;
+            }
+            activeStopPoint = randomizeStopPoint
+                ? usable[UnityEngine.Random.Range(0, usable.Count)]
+                : usable[stopPointCursor++ % usable.Count];
+            Debug.Log($"[EmergencyBraking] BMW will stop at '{activeStopPoint.name}'.", this);
+        }
+
+        // Distance from the BMW to the stop point (negative once it has passed it).
+        float RemainingToStop()
+        {
+            Vector3 to = activeStopPoint.position - leadBody.position; to.y = 0f;
+            float sign = Vector3.Dot(to, leadHeading) >= 0f ? 1f : -1f;
+            return sign * to.magnitude;
+        }
+
+        bool ShouldBrakeNow(float elapsed)
+        {
+            if (!UsingFixedStop) return elapsed >= activeBrakeDelay;      // old behaviour: random time
+            float v = leadCommandedSpeed;
+            if (v < 1f) return false;                                      // BMW is not really moving yet
+            float brakingDistance = v * v / (2f * Mathf.Max(1f, activeDeceleration));
+            return RemainingToStop() <= brakingDistance;                   // brake at the last moment that still stops on the point
+        }
+
+        // Works out the braking force that makes the BMW stop exactly on the chosen point.
+        void AimBrakingAtStopPoint()
+        {
+            if (!UsingFixedStop) return;
+            float v = Mathf.Max(0f, leadCommandedSpeed);
+            float remaining = RemainingToStop();
+            if (remaining < .5f || v < 1f) return;                         // too late or not moving: keep the normal braking
+            activeDeceleration = Mathf.Clamp(v * v / (2f * remaining), 1f, Mathf.Max(1f, maxFixedStopDeceleration));
+        }
+
+        void OnDrawGizmos()
+        {
+            if (fixedStopPoints == null) return;
+            Gizmos.color = Color.yellow;
+            foreach (var p in fixedStopPoints)
+            {
+                if (!p) continue;
+                Gizmos.matrix = p.localToWorldMatrix;
+                Gizmos.DrawWireCube(new Vector3(0f, .5f, 0f), new Vector3(2f, 1f, 4.5f));
+            }
+            Gizmos.matrix = Matrix4x4.identity;
         }
 
         // Puts the target zone where a safe stop is: behind the lead's final stopping point.
@@ -449,6 +531,29 @@ namespace RoadSense.Scenarios
                 if (h.sqrMagnitude > .01f) brakingZone.rotation = Quaternion.LookRotation(h.normalized, Vector3.up);
             }
             brakingZone.position = center;
+        }
+
+        // Snaps the target zone onto the road surface and tilts it to match the slope.
+        void SnapZoneToRoad()
+        {
+            if (!brakingZone) return;
+            var hits = Physics.RaycastAll(brakingZone.position + Vector3.up * 2f, Vector3.down, 30f,
+                                          groundLayers, QueryTriggerInteraction.Ignore);
+            bool found = false;
+            float bestDist = float.MaxValue;
+            RaycastHit best = default;
+            foreach (var h in hits)
+            {
+                var t = h.collider.transform;
+                if (t.IsChildOf(leadBody.transform) || t.IsChildOf(player.transform) || t.IsChildOf(brakingZone)) continue;
+                if (h.distance < bestDist) { bestDist = h.distance; best = h; found = true; }
+            }
+            if (!found) return;
+
+            Vector3 fwd = Vector3.ProjectOnPlane(brakingZone.forward, best.normal);
+            if (fwd.sqrMagnitude < .001f) fwd = Vector3.ProjectOnPlane(Vector3.forward, best.normal);
+            brakingZone.rotation = Quaternion.LookRotation(fwd.normalized, best.normal);
+            brakingZone.position = best.point + best.normal * zoneHeightAboveRoad;
         }
 
         void SetZoneVisible(bool visible)
@@ -481,7 +586,8 @@ namespace RoadSense.Scenarios
             CurrentPhase = Phase.Result; IsArmed = false; HideHint(); HideAlert();
             StoppingDistance = HorizontalDistance(playerBrakeEventPosition, player.Body.position);
             StopLead(); player.Body.linearVelocity = Vector3.zero; player.Body.angularVelocity = Vector3.zero; player.Body.isKinematic = true; player.enabled = false; ShowResult();
-            TrainingResultReporter.ReportCompleted("Emergency Braking", Passed ? "PASS" : "FAIL", scenarioStartedAt >= 0f ? Mathf.Max(0f, Time.time - scenarioStartedAt) : -1f, ReactionTime, ComputeScore());        }
+            TrainingResultReporter.ReportCompleted("Emergency Braking", Passed ? "PASS" : "FAIL", scenarioStartedAt >= 0f ? Mathf.Max(0f, Time.time - scenarioStartedAt) : -1f, ReactionTime, ComputeScore());
+        }
 
         void ResetStateAndVehicles()
         {
@@ -748,7 +854,7 @@ namespace RoadSense.Scenarios
             };
             string reaction = PlayerReacted ? $"{ReactionTime:0.00} seconds" : "NOT APPLIED";
             int score = ComputeScore();
-            resultText.text = $"EMERGENCY BRAKING TEST\n{outcome}\n\nReaction Time: {reaction}\nScore: {score}\nStatus: {(Passed ? "Passed" : "Incident")}";
+            resultText.text = $"EMERGENCY BRAKING TEST\n{outcome}\n\nReaction Time: {reaction}\nScore: {score}\nStatus: {(Passed ? "Passed" : "Failed")}";
             resultText.color = Passed ? new Color(.3f, 1f, .55f) : new Color(1f, .38f, .38f); resultCanvas.gameObject.SetActive(true);
         }
 

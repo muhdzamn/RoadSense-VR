@@ -48,6 +48,7 @@ public sealed class ScenarioSelectionSystem : MonoBehaviour
         yield return null;
         if (initialized) yield break;
         initialized = true;
+        RoadSense.Hardware.WheelInput.ResetHandledExternally = true; // wheel reset -> HandleWheelButtons()
         vehicle = FindFirstObjectByType<BeginnerPorsche>(FindObjectsInactive.Include);
         timeScaleBeforeMenu = Time.timeScale;
         BuildInterface();
@@ -121,6 +122,9 @@ public sealed class ScenarioSelectionSystem : MonoBehaviour
         var freePlayButton = CreateScenarioButton(content, "Free Play", true);
         AddButtonLayout(freePlayButton);
         freePlayButton.onClick.AddListener(StartFreePlay);
+        // Steering wheel calibration screen (WheelCalibrationUI) can be opened from the menu.
+        var wheelButton = CreateButton(content, "Steering Wheel Setup", NavyLight, BlueHover, new Vector2(500, 78));
+        AddButtonLayout(wheelButton); wheelButton.onClick.AddListener(OpenWheelCalibration);
 
         var hint = CreateText(content, "Select a driving test or free drive", 17, Muted, TextAnchor.MiddleCenter, Vector2.zero, new Vector2(520, 35), FontStyle.Normal);
         var hintLayout = hint.gameObject.AddComponent<LayoutElement>();
@@ -147,6 +151,9 @@ public sealed class ScenarioSelectionSystem : MonoBehaviour
         var exit = CreateButton(settingsContent, "Change Scenario", NavyLight, BlueHover, new Vector2(430, 64));
         exit.GetComponent<RectTransform>().anchoredPosition = new Vector2(0, 88);
         exit.onClick.AddListener(ExitToScenarioSelection);
+        var wheelSetup = CreateButton(settingsContent, "Steering Wheel Setup", NavyLight, BlueHover, new Vector2(430, 64));
+        wheelSetup.GetComponent<RectTransform>().anchoredPosition = new Vector2(0, 172);
+        wheelSetup.onClick.AddListener(OpenWheelCalibration);
         settingsPanel.SetActive(false);
     }
 
@@ -403,9 +410,59 @@ void Update()
     }
 }
 
+    // ---------- Steering wheel (RoadSense.Hardware.WheelInput) ----------
+    // Only the INPUT source is added here: each scenario's own public reset method is called,
+    // exactly what its keyboard reset key (T / R) already does. Scenario logic is unchanged.
+    void HandleWheelButtons()
+    {
+        var wheel = RoadSense.Hardware.WheelInput.Current;
+        if (!initialized || wheel == null) return;
+
+        // "Back": while driving -> pause menu, in the pause menu -> resume.
+        if (wheel.MenuBackPressed)
+        {
+            if (State == ScenarioState.Settings) ResumeFreePlay();
+            else OpenSettings(); // ignores the request when not driving
+        }
+
+        if (!wheel.ResetPressed) return;
+        switch (State)
+        {
+            case ScenarioState.FreePlay:
+                if (vehicle) vehicle.ResetVehicle();
+                break;
+            case ScenarioState.ReverseParking:
+                var reverse = FindAnyObjectByType<RoadSense.Scenarios.ReverseParkingScenario>(FindObjectsInactive.Include);
+                if (reverse) reverse.ResetScenario();
+                break;
+            case ScenarioState.EmergencyBraking:
+                var emergency = FindAnyObjectByType<RoadSense.Scenarios.EmergencyBrakingScenario>(FindObjectsInactive.Include);
+                // same rule as its T key: no reset while it is still waiting to start
+                if (emergency && emergency.CurrentPhase != RoadSense.Scenarios.EmergencyBrakingScenario.Phase.Waiting) emergency.ResetScenario();
+                break;
+            case ScenarioState.PedestrianCrossing:
+                var crossing = FindAnyObjectByType<RoadSense.Scenarios.ReferencePedestrianCrossingScenario>(FindObjectsInactive.Include);
+                // same rule as its T key
+                if (crossing && crossing.CurrentPhase != RoadSense.Scenarios.ReferencePedestrianCrossingScenario.Phase.Ready
+                             && crossing.CurrentPhase != RoadSense.Scenarios.ReferencePedestrianCrossingScenario.Phase.WaitingForApproach)
+                    crossing.ResetScenario();
+                break;
+        }
+    }
+
+    void LateUpdate() => HandleWheelButtons();
+
+    void OpenWheelCalibration()
+    {
+        var wheel = RoadSense.Hardware.WheelInput.GetOrCreate();
+        var screen = wheel.GetComponent<RoadSense.Hardware.WheelCalibrationUI>();
+        if (screen) screen.SetOpen(true);
+    }
+
 
     void OnDestroy()
     {
+        RoadSense.Hardware.WheelInput.ResetHandledExternally = false;
         if (Time.timeScale == 0f) Time.timeScale = timeScaleBeforeMenu;
     }
 }

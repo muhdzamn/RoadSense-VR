@@ -487,12 +487,12 @@ namespace RoadSense.Scenarios
                     ? $"{ReactionTime:0.00} s"
                     : "N/A";
 
-            string status = Passed ? "Passed" : "Incident";
+            string status = Passed ? "Passed" : "Failed";
 
             resultText.text =
                 $"REVERSE PARKING TEST\n\n" +
                 $"Reaction Time: {reactionDisplay}\n\n" +
-                $"Score (/100): {Score}\n\n" +
+                $"Score: {Score}\n\n" +
                 $"Status: {status}";
 
             resultText.color = Passed

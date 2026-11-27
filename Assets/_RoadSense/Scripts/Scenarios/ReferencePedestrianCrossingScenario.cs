@@ -396,10 +396,10 @@ namespace RoadSense.Scenarios
                 "Pedestrian Collision" => "COLLISION DETECTED",
                 "Failed to Stop for Pedestrian" => "FAILED TO STOP FOR PEDESTRIANS",
                 "Unsafe Passing During Crossing" => "UNSAFE PASSING DURING CROSSING",
-                _ => string.IsNullOrEmpty(reason) ? "INCIDENT" : reason.ToUpperInvariant()
+                _ => string.IsNullOrEmpty(reason) ? "FAILED" : reason.ToUpperInvariant()
             };
             string reaction = ReactionTime > 0f ? $"{ReactionTime:0.00} seconds" : "NOT APPLIED";
-            metrics.text = $"PEDESTRIAN CROSSING\n{outcome}\n\nReaction Time: {reaction}\nScore: {ComputeScore()}\nStatus: {(pass ? "Passed" : "Incident")}";
+            metrics.text = $"PEDESTRIAN CROSSING\n{outcome}\n\nReaction Time: {reaction}\nScore: {ComputeScore()}\nStatus: {(pass ? "Passed" : "Failed")}";
             metrics.color = pass ? new Color(.3f, 1f, .55f) : new Color(1f, .38f, .38f);
             metrics.gameObject.SetActive(true);
             retry.gameObject.SetActive(true);
