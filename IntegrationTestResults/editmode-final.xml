@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="17" result="Passed" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-10-01 17:30:43Z" end-time="2026-10-01 17:30:46Z" duration="3.5474783">
+  <test-suite type="TestSuite" id="1000" name="RoadSense-VR" fullname="RoadSense-VR" runstate="Runnable" testcasecount="17" result="Passed" start-time="2026-10-01 17:30:43Z" end-time="2026-10-01 17:30:46Z" duration="3.547478" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1021" name="RoadSense.Tests.dll" fullname="C:/RoadSense-VR/Library/ScriptAssemblies/RoadSense.Tests.dll" runstate="Runnable" testcasecount="17" result="Passed" start-time="2026-10-01 17:30:43Z" end-time="2026-10-01 17:30:46Z" duration="3.540837" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="32296" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="IntegrationTests" fullname="IntegrationTests" classname="IntegrationTests" runstate="Runnable" testcasecount="17" result="Passed" start-time="2026-10-01 17:30:43Z" end-time="2026-10-01 17:30:46Z" duration="3.539748" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="ParameterizedMethod" id="1012" name="ActivationIsNotCompletion" fullname="IntegrationTests.ActivationIsNotCompletion" classname="IntegrationTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-10-01 17:30:43Z" end-time="2026-10-01 17:30:43Z" duration="0.020327" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1009" name="ActivationIsNotCompletion(&quot;pedestrian&quot;)" fullname="IntegrationTests.ActivationIsNotCompletion(&quot;pedestrian&quot;)" methodname="ActivationIsNotCompletion" classname="IntegrationTests" runstate="Runnable" seed="1901439251" result="Passed" start-time="2026-10-01 17:30:43Z" end-time="2026-10-01 17:30:43Z" duration="0.012284" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1010" name="ActivationIsNotCompletion(&quot;violation&quot;)" fullname="IntegrationTests.ActivationIsNotCompletion(&quot;violation&quot;)" methodname="ActivationIsNotCompletion" classname="IntegrationTests" runstate="Runnable" seed="792344106" result="Passed" start-time="2026-10-01 17:30:43Z" end-time="2026-10-01 17:30:43Z" duration="0.000217" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1011" name="ActivationIsNotCompletion(&quot;blind-access&quot;)" fullname="IntegrationTests.ActivationIsNotCompletion(&quot;blind-access&quot;)" methodname="ActivationIsNotCompletion" classname="IntegrationTests" runstate="Runnable" seed="1119433447" result="Passed" start-time="2026-10-01 17:30:43Z" end-time="2026-10-01 17:30:43Z" duration="0.000320" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+        </test-suite>
+        <test-case id="1019" name="ApproachLaneHasGroundAndSignalVisuals" fullname="IntegrationTests.ApproachLaneHasGroundAndSignalVisuals" methodname="ApproachLaneHasGroundAndSignalVisuals" classname="IntegrationTests" runstate="Runnable" seed="1778998305" result="Passed" start-time="2026-10-01 17:30:43Z" end-time="2026-10-01 17:30:45Z" duration="1.946113" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1013" name="BlindAccessRequiresStopBeforeEmergence" fullname="IntegrationTests.BlindAccessRequiresStopBeforeEmergence" methodname="BlindAccessRequiresStopBeforeEmergence" classname="IntegrationTests" runstate="Runnable" seed="1842153120" result="Passed" start-time="2026-10-01 17:30:45Z" end-time="2026-10-01 17:30:45Z" duration="0.000549" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1017" name="DpapiRoundTripDoesNotStorePlainCredential" fullname="IntegrationTests.DpapiRoundTripDoesNotStorePlainCredential" methodname="DpapiRoundTripDoesNotStorePlainCredential" classname="IntegrationTests" runstate="Runnable" seed="1682032092" result="Passed" start-time="2026-10-01 17:30:45Z" end-time="2026-10-01 17:30:45Z" duration="0.004050" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1008" name="LaunchPreservesOpaqueSession" fullname="IntegrationTests.LaunchPreservesOpaqueSession" methodname="LaunchPreservesOpaqueSession" classname="IntegrationTests" runstate="Runnable" seed="1670688349" result="Passed" start-time="2026-10-01 17:30:45Z" end-time="2026-10-01 17:30:45Z" duration="0.001872" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1015" name="PedestrianRecordsMeasuredBrakeThenHeldStop" fullname="IntegrationTests.PedestrianRecordsMeasuredBrakeThenHeldStop" methodname="PedestrianRecordsMeasuredBrakeThenHeldStop" classname="IntegrationTests" runstate="Runnable" seed="594137780" result="Passed" start-time="2026-10-01 17:30:45Z" end-time="2026-10-01 17:30:45Z" duration="0.001657" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1016" name="RegistryRejectsArbitraryScene" fullname="IntegrationTests.RegistryRejectsArbitraryScene" methodname="RegistryRejectsArbitraryScene" classname="IntegrationTests" runstate="Runnable" seed="1968834111" result="Passed" start-time="2026-10-01 17:30:45Z" end-time="2026-10-01 17:30:45Z" duration="0.002365" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-suite type="ParameterizedMethod" id="1007" name="RejectUntrustedLaunch" fullname="IntegrationTests.RejectUntrustedLaunch" classname="IntegrationTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-10-01 17:30:45Z" end-time="2026-10-01 17:30:45Z" duration="0.017706" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1002" name="RejectUntrustedLaunch(&quot;https://launch?sessionId=a&amp;launchToken=abcdefghijklmnop&quot;)" fullname="IntegrationTests.RejectUntrustedLaunch(&quot;https://launch?sessionId=a&amp;launchToken=abcdefghijklmnop&quot;)" methodname="RejectUntrustedLaunch" classname="IntegrationTests" runstate="Runnable" seed="530478337" result="Passed" start-time="2026-10-01 17:30:45Z" end-time="2026-10-01 17:30:45Z" duration="0.000871" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1003" name="RejectUntrustedLaunch(&quot;roadsensevr://launch?sessionId=a&amp;launchToken=abcdefghijklmnop&amp;scene=arbitrary&quot;)" fullname="IntegrationTests.RejectUntrustedLaunch(&quot;roadsensevr://launch?sessionId=a&amp;launchToken=abcdefghijklmnop&amp;scene=arbitrary&quot;)" methodname="RejectUntrustedLaunch" classname="IntegrationTests" runstate="Runnable" seed="1727326614" result="Passed" start-time="2026-10-01 17:30:45Z" end-time="2026-10-01 17:30:45Z" duration="0.000210" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1004" name="RejectUntrustedLaunch(&quot;roadsensevr://launch?sessionId=a&amp;sessionId=b&amp;launchToken=abcdefghijklmnop&quot;)" fullname="IntegrationTests.RejectUntrustedLaunch(&quot;roadsensevr://launch?sessionId=a&amp;sessionId=b&amp;launchToken=abcdefghijklmnop&quot;)" methodname="RejectUntrustedLaunch" classname="IntegrationTests" runstate="Runnable" seed="1487526475" result="Passed" start-time="2026-10-01 17:30:45Z" end-time="2026-10-01 17:30:45Z" duration="0.000114" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1005" name="RejectUntrustedLaunch(&quot;roadsensevr://launch?sessionId=../a&amp;launchToken=abcdefghijklmnop&quot;)" fullname="IntegrationTests.RejectUntrustedLaunch(&quot;roadsensevr://launch?sessionId=../a&amp;launchToken=abcdefghijklmnop&quot;)" methodname="RejectUntrustedLaunch" classname="IntegrationTests" runstate="Runnable" seed="145943189" result="Passed" start-time="2026-10-01 17:30:45Z" end-time="2026-10-01 17:30:45Z" duration="0.000211" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1006" name="RejectUntrustedLaunch(&quot;roadsensevr://launch?sessionId=a&amp;launchToken=x&quot;)" fullname="IntegrationTests.RejectUntrustedLaunch(&quot;roadsensevr://launch?sessionId=a&amp;launchToken=x&quot;)" methodname="RejectUntrustedLaunch" classname="IntegrationTests" runstate="Runnable" seed="1700647797" result="Passed" start-time="2026-10-01 17:30:45Z" end-time="2026-10-01 17:30:45Z" duration="0.000107" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+        </test-suite>
+        <test-case id="1018" name="ResultIncludesNullReactionAndNoClientScore" fullname="IntegrationTests.ResultIncludesNullReactionAndNoClientScore" methodname="ResultIncludesNullReactionAndNoClientScore" classname="IntegrationTests" runstate="Runnable" seed="238975094" result="Passed" start-time="2026-10-01 17:30:45Z" end-time="2026-10-01 17:30:45Z" duration="0.001115" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1020" name="SceneHasOneActiveVehicleAndThreeEnabledZones" fullname="IntegrationTests.SceneHasOneActiveVehicleAndThreeEnabledZones" methodname="SceneHasOneActiveVehicleAndThreeEnabledZones" classname="IntegrationTests" runstate="Runnable" seed="1985654990" result="Passed" start-time="2026-10-01 17:30:45Z" end-time="2026-10-01 17:30:46Z" duration="1.534492" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1014" name="SignalRequiresNearLineStopThenGreenCrossing" fullname="IntegrationTests.SignalRequiresNearLineStopThenGreenCrossing" methodname="SignalRequiresNearLineStopThenGreenCrossing" classname="IntegrationTests" runstate="Runnable" seed="724011344" result="Passed" start-time="2026-10-01 17:30:46Z" end-time="2026-10-01 17:30:46Z" duration="0.000641" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Saving results to: C:/Users/zamqt/AppData/LocalLow/DefaultCompany/RoadSense-VR\TestResults.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
