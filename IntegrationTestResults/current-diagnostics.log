@@ -1,0 +1,41 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.5/staging' branch; Version is '6000.5.9f1 (b57deb96f08d) revision 11894251'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) CoreSingleLanguage' Language: 'en' Physical Memory: 16004 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-10-13T17:40:02Z
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-zamqt" at "2026-10-13T17:40:02.7746543Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 21072, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              c39b55a8a1104bfcb4348852b961eba5
+  Correlation Id:          5bc1d116c44d9ac24e027a0314fffca0
+  External correlation Id: 7259729315894896469
+  Machine Id:              M1edcof65LuKfj/LCfkKCU5iEsg=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-zamqt" (connect: 0.00s, validation: 0.01s, handshake: 0.05s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-zamqt-notifications" at "2026-10-13T17:40:02.8265137Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968466154592-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.01
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.07s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.5.9f1\Editor\Unity.exe
+-batchmode
+-nographics
+-quit
+-projectPath
+C:/RoadSense-VR
+-logFile
+C:/RoadSense-VR/IntegrationTestResults/current-diagnostics.log
+Successfully changed project path to: C:/RoadSense-VR
+C:/RoadSense-VR
+Exiting without the bug reporter. Application will terminate with return code 1

@@ -1,0 +1,124 @@
+ZONE Pedestrian Hazard position=(-1.75, 1.00, -34.00) forward=(0.00, 0.00, 1.00) CAR_Y=0.55
+ACTOR Crossing pedestrian proxy (-4.70, 0.24, -22.00)
+ROUTE Crossing pedestrian proxy waypoint 0 (-3.00, 0.06, -22.00)
+ROUTE Crossing pedestrian proxy waypoint 1 (4.70, 0.24, -22.00)
+CANDIDATE center=(-1.75, 1.00, -80.00)
+GROUND -18 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -14 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -10 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -6 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -2 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 2 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 6 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 10 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 14 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 18 Road surface y=0.08;Compact ground 64 x 128m y=-0.05;Terrain 1000m square y=-0.12
+OVERLAP 
+CANDIDATE center=(-1.75, 1.00, -120.00)
+GROUND -18 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -14 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -10 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -6 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -2 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 2 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 6 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 10 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 14 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 18 Road surface y=0.08;Terrain 1000m square y=-0.12
+OVERLAP 
+CANDIDATE center=(-1.75, 1.00, -160.00)
+GROUND -18 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -14 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -10 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -6 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -2 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 2 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 6 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 10 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 14 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 18 Road surface y=0.08;Terrain 1000m square y=-0.12
+OVERLAP 
+CANDIDATE center=(-1.75, 1.00, -200.00)
+GROUND -18 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -14 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -10 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -6 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -2 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 2 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 6 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 10 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 14 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 18 Road surface y=0.08;Terrain 1000m square y=-0.12
+OVERLAP 
+CANDIDATE center=(-1.75, 1.00, -240.00)
+GROUND -18 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -14 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -10 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -6 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -2 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 2 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 6 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 10 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 14 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 18 Road surface y=0.08;Terrain 1000m square y=-0.12
+OVERLAP 
+CANDIDATE center=(-1.75, 1.00, 80.00)
+GROUND -18 Road surface y=0.08;Compact ground 64 x 128m y=-0.05;Terrain 1000m square y=-0.12
+GROUND -14 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -10 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -6 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -2 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 2 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 6 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 10 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 14 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 18 Road surface y=0.08;Terrain 1000m square y=-0.12
+OVERLAP 
+CANDIDATE center=(-1.75, 1.00, 120.00)
+GROUND -18 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -14 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -10 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -6 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -2 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 2 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 6 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 10 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 14 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 18 Road surface y=0.08;Terrain 1000m square y=-0.12
+OVERLAP 
+CANDIDATE center=(-1.75, 1.00, 160.00)
+GROUND -18 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -14 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -10 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -6 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -2 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 2 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 6 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 10 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 14 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 18 Road surface y=0.08;Terrain 1000m square y=-0.12
+OVERLAP 
+CANDIDATE center=(-1.75, 1.00, 200.00)
+GROUND -18 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -14 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -10 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -6 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -2 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 2 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 6 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 10 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 14 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 18 Road surface y=0.08;Terrain 1000m square y=-0.12
+OVERLAP 
+CANDIDATE center=(-1.75, 1.00, 240.00)
+GROUND -18 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -14 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -10 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -6 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND -2 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 2 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 6 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 10 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 14 Road surface y=0.08;Terrain 1000m square y=-0.12
+GROUND 18 Road surface y=0.08;Terrain 1000m square y=-0.12
+OVERLAP 

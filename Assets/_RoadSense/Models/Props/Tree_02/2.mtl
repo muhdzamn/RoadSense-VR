@@ -1,0 +1,28 @@
+newmtl Meshpart1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0102561 0.0101182 0.010535 
+
+d 1
+
+Ns 0
+
+map_Ka Meshpart1_diff.png
+map_Kd Meshpart1_diff.png
+map_d Meshpart1_diff.png
+
+newmtl Mesh1Mtl
+Material Color
+Ka 0.940601 0.940601 0.940601
+Kd 0.940601 0.940601 0.940601
+Ks 0.0258204 0.0258204 0.0258204 
+
+d 0.803922
+
+Ns 0
+
+map_Ka Mesh1_diff.png
+map_Kd Mesh1_diff.png
+map_d Mesh1_diff.png
+

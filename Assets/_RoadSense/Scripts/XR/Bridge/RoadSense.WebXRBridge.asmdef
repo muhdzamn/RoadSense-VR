@@ -1,0 +1,22 @@
+{
+    "name": "RoadSense.WebXRBridge",
+    "rootNamespace": "RoadSense.XRBridge",
+    "references": [
+        "WebXR"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.de-panther.webxr",
+            "expression": "0.22.0",
+            "define": "ROADSENSE_WEBXR"
+        }
+    ],
+    "noEngineReferences": false
+}

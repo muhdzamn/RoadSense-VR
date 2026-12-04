@@ -1,0 +1,72 @@
+newmtl Roadmarking1Mtl
+Material Color
+Ka 0.91575 0.618686 0.0253713
+Kd 0.91575 0.618686 0.0253713
+Ks 0.0359118 0.0242622 0.000994952 
+
+d 1
+
+Ns 0
+
+map_Ka Roadmarking1_diff.png
+map_Kd Roadmarking1_diff.png
+map_d Roadmarking1_diff.png
+
+map_Bump Roadmarking1_nmap.png
+
+map_Ns Roadmarking1_spec.png
+
+newmtl Roadmarking2Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0146516 0.0144545 0.01505 
+
+d 1
+
+Ns 0
+
+map_Ka Roadmarking1_diff.png
+map_Kd Roadmarking1_diff.png
+map_d Roadmarking1_diff.png
+
+map_Bump Roadmarking1_nmap.png
+
+map_Ns Roadmarking1_spec.png
+
+newmtl Part1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0161167 0.0159 0.016555 
+
+d 1
+
+Ns 0
+
+map_Ka Part1_diff.png
+map_Kd Part1_diff.png
+map_d Part1_diff.png
+
+map_Bump Part1_nmap.png
+
+map_Ns Part1_spec.png
+
+newmtl Road1Mtl
+Material Color
+Ka 0.00715504 0.018913 0.0315514
+Kd 0.00715504 0.018913 0.0315514
+Ks 0.000308649 0.000815854 0.00136104 
+
+d 1
+
+Ns 0
+
+map_Ka Part1_diff.png
+map_Kd Part1_diff.png
+map_d Part1_diff.png
+
+map_Bump Part1_nmap.png
+
+map_Ns Part1_spec.png
+

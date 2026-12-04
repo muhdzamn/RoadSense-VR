@@ -1,0 +1,296 @@
+newmtl Meshpart1Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ks 0.00102419 0.00102419 0.00102419 
+
+d 1
+
+Ns 0
+
+map_Ka PaintCaliper1_diff.png
+map_Kd PaintCaliper1_diff.png
+map_d PaintCaliper1_diff.png
+
+map_Bump PaintCaliper1_nmap.png
+
+newmtl PaintCaliper1Mtl
+Material Color
+Ka 0.940601 0.940601 0.940601
+Kd 0.940601 0.940601 0.940601
+Ks 0.372552 0.372552 0.372552 
+
+d 1
+
+Ns 0
+
+map_Ka PaintCaliper1_diff.png
+map_Kd PaintCaliper1_diff.png
+map_d PaintCaliper1_diff.png
+
+map_Bump PaintCaliper1_nmap.png
+
+newmtl DrilledRotor1Mtl
+Material Color
+Ka 0.618686 0.618686 0.618686
+Kd 0.618686 0.618686 0.618686
+Ks 0.0388195 0.0388195 0.0388195 
+
+d 1
+
+Ns 0
+
+map_Ka PaintCaliper1_diff.png
+map_Kd PaintCaliper1_diff.png
+map_d PaintCaliper1_diff.png
+
+map_Bump PaintCaliper1_nmap.png
+
+newmtl Tyre1Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ks 0.000162248 0.000162248 0.000162248 
+
+d 1
+
+Ns 0
+
+map_Ka PaintCaliper1_diff.png
+map_Kd PaintCaliper1_diff.png
+map_d PaintCaliper1_diff.png
+
+map_Bump PaintCaliper1_nmap.png
+
+newmtl Carbon1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0234425 0.0231273 0.02408 
+
+d 1
+
+Ns 0
+
+map_Ka Carbon1_diff.png
+map_Kd Carbon1_diff.png
+map_d Carbon1_diff.png
+
+newmtl WhiteMetal1Mtl
+Material Color
+Ka 0.867136 0.487765 0.0356144
+Kd 0.867136 0.487765 0.0356144
+Ks 0.0544085 0.0306049 0.00223463 
+
+d 1
+
+Ns 0
+
+map_Ka PaintCaliper1_diff.png
+map_Kd PaintCaliper1_diff.png
+map_d PaintCaliper1_diff.png
+
+map_Bump PaintCaliper1_nmap.png
+
+newmtl Paint1Mtl
+Material Color
+Ka 0 1 0
+Kd 0 1 0
+Ks 0 0.666667 0 
+
+d 1
+
+Ns 255
+
+map_Ka Paint1_diff.png
+map_Kd Paint1_diff.png
+map_d Paint1_diff.png
+
+map_Bump Paint1_nmap.png
+
+map_Ns Paint1_spec.png
+
+newmtl WhiteMetal5Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ks 0.00172388 0.00172388 0.00172388 
+
+d 1
+
+Ns 255
+
+map_Ka Paint1_diff.png
+map_Kd Paint1_diff.png
+map_d Paint1_diff.png
+
+map_Bump Paint1_nmap.png
+
+map_Ns Paint1_spec.png
+
+newmtl WhiteMetal6Mtl
+Material Color
+Ka 0.940601 0.940601 0.940601
+Kd 0.940601 0.940601 0.940601
+Ks 0.627067 0.627067 0.627067 
+
+d 1
+
+Ns 255
+
+map_Ka Paint1_diff.png
+map_Kd Paint1_diff.png
+map_d Paint1_diff.png
+
+map_Bump Paint1_nmap.png
+
+map_Ns Paint1_spec.png
+
+newmtl Badge1Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ks 0.00102419 0.00102419 0.00102419 
+
+d 1
+
+Ns 0
+
+map_Ka Badge1_diff.png
+map_Kd Badge1_diff.png
+map_d Badge1_diff.png
+
+newmtl Meshpart7Mtl
+Material Color
+Ka 0.103634 0.108711 0.14198
+Kd 0.103634 0.108711 0.14198
+Ks 0.0410472 0.0430581 0.0562353 
+
+d 1
+
+Ns 0
+
+map_Ka PaintCaliper1_diff.png
+map_Kd PaintCaliper1_diff.png
+map_d PaintCaliper1_diff.png
+
+map_Bump PaintCaliper1_nmap.png
+
+newmtl Meshpart8Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ks 0.00102419 0.00102419 0.00102419 
+
+d 0.2
+
+Ns 0
+
+map_Ka PaintCaliper1_diff.png
+map_Kd PaintCaliper1_diff.png
+map_d PaintCaliper1_diff.png
+
+map_Bump PaintCaliper1_nmap.png
+
+newmtl Meshpart10Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.0901961 0.0901961 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Meshpart10_diff.png
+map_Kd Meshpart10_diff.png
+map_d Meshpart10_diff.png
+
+newmtl Meshpart9Mtl
+Material Color
+Ka 0.940601 0.940601 0.940601
+Kd 0.940601 0.940601 0.940601
+Ks 0.0848385 0.0848385 0.0848385 
+
+d 1
+
+Ns 0
+
+newmtl Meshpart11Mtl
+Material Color
+Ka 0.940601 0.940601 0.940601
+Kd 0.940601 0.940601 0.940601
+Ks 0.372552 0.372552 0.372552 
+
+d 1
+
+Ns 0
+
+map_Ka Meshpart11_diff.png
+map_Kd Meshpart11_diff.png
+map_d Meshpart11_diff.png
+
+newmtl Meshpart12Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ks 8.11239e-05 8.11239e-05 8.11239e-05 
+
+d 1
+
+Ns 0
+
+map_Ka Meshpart11_diff.png
+map_Kd Meshpart11_diff.png
+map_d Meshpart11_diff.png
+
+newmtl Meshpart18Mtl
+Material Color
+Ka 0 0.0103978 0.116576
+Kd 0 0.0103978 0.116576
+Ks 0 0.000407757 0.0045716 
+
+d 1
+
+Ns 0
+
+map_Ka Meshpart18_diff.png
+map_Kd Meshpart18_diff.png
+map_d Meshpart18_diff.png
+
+map_Bump Meshpart18_nmap.png
+
+map_Ns Meshpart18_spec.png
+
+newmtl Meshpart13Mtl
+Material Color
+Ka 0.560499 0.0169881 0.00775103
+Kd 0.560499 0.0169881 0.00775103
+Ks 0.0351686 0.00106592 0.000486339 
+
+d 1
+
+Ns 0
+
+map_Ka PaintCaliper1_diff.png
+map_Kd PaintCaliper1_diff.png
+map_d PaintCaliper1_diff.png
+
+map_Bump PaintCaliper1_nmap.png
+
+newmtl Meshpart16Mtl
+Material Color
+Ka 0.851252 0.827726 0.827726
+Kd 0.851252 0.827726 0.827726
+Ks 0.337162 0.327844 0.327844 
+
+d 0.101961
+
+Ns 0
+
+map_Ka PaintCaliper1_diff.png
+map_Kd PaintCaliper1_diff.png
+map_d PaintCaliper1_diff.png
+
+map_Bump PaintCaliper1_nmap.png
+
